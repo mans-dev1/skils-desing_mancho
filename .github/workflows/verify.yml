@@ -7,7 +7,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, macos-26-intel]
+        os: [windows-latest, ubuntu-latest, macos-latest, macos-26-intel]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 8
     steps:
@@ -32,12 +32,16 @@ jobs:
           python -B "$p\install.py" check
           if ($LASTEXITCODE -ne 0) { throw 'Link check failed' }
           python -B "$p\install.py" remove
-      - name: Reproduce the macOS quick start on the runner
-        if: runner.os == 'macOS' && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'mans-dev1/skils-desing_mancho'
+      - name: Reproduce the shell quick start on macOS and Linux
+        if: runner.os != 'Windows' && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'mans-dev1/skils-desing_mancho'
         shell: bash
         run: |
           git clone https://github.com/mans-dev1/skils-desing_mancho.git "$HOME/desing-mancho" && python3 -B "$HOME/desing-mancho/install.py"
           python3 -B "$HOME/desing-mancho/install.py" check
+          test -L "$HOME/.agents/skills/st-mancho"
+          test -L "$HOME/.claude/skills/st-mancho"
+          python3 -B "$HOME/.agents/skills/st-mancho/studio.py" route '$st-mancho санҷ [14] [44]'
+          python3 -B "$HOME/.claude/skills/st-mancho/studio.py" route '/st-mancho улучшить [26] [44]'
           python3 -B "$HOME/desing-mancho/install.py" remove
   examples:
     runs-on: ubuntu-latest

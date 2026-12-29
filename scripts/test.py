@@ -66,6 +66,14 @@ class PackageTests(unittest.TestCase):
             self.assertEqual(marker.read_bytes(), b"owner")
             self.assertFalse(os.path.lexists(self.links[0]))
 
+    def test_legacy_output_encoding(self):
+        self.env["PYTHONIOENCODING"] = "cp1252"
+        output = self.install_cli().decode("utf-8")
+        self.assertIn("Тест profile", output)
+        self.assertIn("Claude Code OK", output)
+        self.assertIn("Codex OK", output)
+        self.install_cli("remove")
+
     def test_rollback(self):
         original = install.register
 
@@ -89,7 +97,7 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(len(route("topics")), 25)
         self.assertEqual(len(route("ui")), 9)
         self.assertEqual(route("route", "$st-mancho")["mode"], "редизайн")
-        for prefix in ["$st-mancho audit", "/st-mancho проверить", "санҷ"]:
+        for prefix in ["$st-mancho audit", "/st-mancho проверить", "санҷ", "/st-mancho аудит"]:
             result = route("route", prefix + " [14] [44]")
             self.assertFalse(result["project_write"])
             self.assertTrue(result["audit_only"])
@@ -108,6 +116,7 @@ class PackageTests(unittest.TestCase):
         self.assertEqual(len({r["id"] for r in all_rows}), 90)
         self.assertTrue(all(r["url"].startswith("https://") for r in all_rows))
         self.assertEqual(route("search", "bilalgursen")[0]["repo"], "bilalgursen/liquid-glass")
+        self.assertTrue((SKILL / route("search", "button")[0]["local"] / "glass-button.tsx").is_file())
         ideas = route("ideas", "mobile")
         self.assertNotEqual(ideas["ideas"][0][0], ideas["ideas"][1][0])
         self.assertTrue(set(ideas["reference_ids"]) <= {r["id"] for r in all_rows})

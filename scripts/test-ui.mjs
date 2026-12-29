@@ -81,8 +81,13 @@ try {
       assert.match(await page.locator("input").inputValue(),/^\$st-mancho улучшить \[26\].*\[44\]/)
       await page.locator("select").first().selectOption({label:"Claude Code"})
       assert.match(await page.locator("input").inputValue(),/^\/st-mancho улучшить/)
+      const field = page.locator("input")
+      await field.fill(await field.inputValue()+"Только каталог")
+      await page.locator("nav button").nth(5).click()
+      assert.equal(await field.inputValue(),"/st-mancho проверить Только каталог")
       await page.locator("nav button").nth(9).click()
       assert.ok(await page.locator("#ui").isDisabled())
+      assert.equal((await field.inputValue()).trim(),"/st-mancho вернуть")
     }
     await page.close()
     console.log(view, sizes.length, "widths and interaction tests passed")

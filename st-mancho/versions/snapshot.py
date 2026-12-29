@@ -249,6 +249,8 @@ def main(argv):
         print("restored", current["id"])
 
 if __name__=="__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     try:
         main(sys.argv[1:])
     except (ValueError, OSError, KeyError, TypeError, zlib.error) as e:

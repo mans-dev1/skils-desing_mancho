@@ -95,18 +95,24 @@ def run(paths, action):
         for client, path in paths:
             if not owned(path) or not (path / "SKILL.md").samefile(SKILL / "SKILL.md"):
                 raise ValueError(f"Cannot verify {path}")
-            print(f"{client} OK  {path}")
     except BaseException:
         for path in reversed(added):
             disconnect(path)
         raise
-    print("Open a new chat. Claude Code: /st-mancho    Codex: $st-mancho")
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["install", "check", "remove"], default="install", nargs="?")
     try:
-        run(client_paths(Path.home()), parser.parse_args().action)
+        action = parser.parse_args().action
+        paths = client_paths(Path.home())
+        run(paths, action)
+        if action != "remove":
+            for client, path in paths:
+                print(f"{client} OK  {path}")
+            print("Open a new chat. Claude Code: /st-mancho    Codex: $st-mancho")
     except (ValueError, OSError, RuntimeError, subprocess.CalledProcessError) as error:
         sys.exit(f"ST Mancho: {error}")

@@ -22,6 +22,8 @@ def route(text):
     s=re.sub(r'^(?:/|\$)st-mancho(?=\s|$)','',text.strip(),flags=re.I).strip()
     word=re.split(r'[\s:,]+',s.lower())[0]
     if not word:return 'редизайн'
+    if word in ('проверка', 'аудит', 'review', 'critique', 'санҷед', 'санч', 'санчиш'):
+        return 'проверить'
     if word in ('вернуть','верни','restore','обновить','update') and word!=s.lower() and not re.fullmatch(r'(?:вернуть|верни) (?:предыдущую )?версию|обновить библиотеку',s.lower()):
         return 'своё'
     return ALIASES.get(word,word if word in MODES else 'своё')
@@ -100,6 +102,9 @@ def main():
         rows=json.loads((ROOT/'library/catalog.json').read_text('utf8'))
         for row in rows:
             row['id']=hashlib.sha256(row['url'].encode()).hexdigest()[:12]
+            if row.get('repo')=='bilalgursen/liquid-glass':
+                row['local']='components/liquid-glass'
+                row['controls']='button кнопка тугма tabs dialog menu slider switch checkbox input search toast carousel'
         return [r for r in rows if a.value.casefold() in ' '.join(r.values()).casefold()]
     if a.action=='menu':return MODES
     if a.action=='topics':

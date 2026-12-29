@@ -1,0 +1,32 @@
+{
+ "palettes": {
+  "графит и мята": {"bg": "#E9EFEA", "surface": "#FBFDFB", "ink": "#1F2624", "accent": "#1F6E54", "on": "#FFFFFF", "second": "#A9D8C2"},
+  "песок и киноварь": {"bg": "#F1E6D2", "surface": "#FBF5E8", "ink": "#2A1D15", "accent": "#B0341D", "on": "#FFFFFF", "second": "#C9A36A"},
+  "индиго и лёд": {"bg": "#E8F0F5", "surface": "#F9FCFD", "ink": "#161D3F", "accent": "#2B3A9B", "on": "#FFFFFF", "second": "#9CC7DB"},
+  "чернила и лимон": {"bg": "#F6F6EC", "surface": "#FFFFFF", "ink": "#12151C", "accent": "#E6E03A", "on": "#12151C", "second": "#8D927C"},
+  "слива и фарфор": {"bg": "#F4F1EF", "surface": "#FFFFFF", "ink": "#2B1526", "accent": "#6B2450", "on": "#FFFFFF", "second": "#D9B8C4"},
+  "хвоя и медь": {"bg": "#10201A", "surface": "#182C24", "ink": "#EFE8DA", "accent": "#C77B4A", "on": "#10201A", "second": "#5E8F78"},
+  "белый и кобальт": {"bg": "#FFFFFF", "surface": "#F1F4FA", "ink": "#0E1424", "accent": "#1546C8", "on": "#FFFFFF", "second": "#B9C7EA"},
+  "уголь и коралл": {"bg": "#17181A", "surface": "#222427", "ink": "#F3EFEA", "accent": "#F0694E", "on": "#17181A", "second": "#8C8F94"},
+  "опал и нефрит": {"bg": "#EAF0EC", "surface": "#F9FBF8", "ink": "#17302B", "accent": "#226A5A", "on": "#FFFFFF", "second": "#E3C7B7"},
+  "сталь и янтарь": {"bg": "#1B2126", "surface": "#262E34", "ink": "#E9EDEF", "accent": "#E8A33A", "on": "#1B2126", "second": "#7F919C"}
+ },
+ "type": {
+  "гуманистический гротеск": {"display": "Golos Text", "text": "Golos Text"},
+  "геометрический гротеск": {"display": "Unbounded", "text": "Onest"},
+  "антиква и нейтральный текст": {"display": "Literata", "text": "IBM Plex Sans"},
+  "узкие заголовки и широкий набор": {"display": "Sofia Sans Extra Condensed", "text": "Wix Madefor Text"},
+  "неогротеск и моноширинные числа": {"display": "Geologica", "text": "Geologica", "numbers": "JetBrains Mono"},
+  "брусковые акценты": {"display": "Bitter", "text": "Commissioner"}
+ },
+ "motion": {
+  "связанный переход": ["shared-morph", "morphing-dialog"],
+  "каскад по приоритету": ["line-reveal", "animated-list"],
+  "короткая пружина": ["text-morph", "dynamic-island", "magnetic"],
+  "проявление маской": ["line-reveal", "reveal-lens", "theme-reveal"],
+  "сдвиг по оси": ["transition-panel", "sliding-tabs", "scroll-velocity"],
+  "смена глубины": ["scroll-scene", "card-stack", "tilt"],
+  "раскрытие от точки ввода": ["expandable-screen", "morphing-popover", "theme-reveal"],
+  "ритм по сетке": ["pixel-image", "flickering-grid", "retro-grid"]
+ }
+}

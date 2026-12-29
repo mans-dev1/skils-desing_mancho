@@ -1,11 +1,7 @@
 node_modules/
-.agent/
 __pycache__/
 *.py[cod]
-.DS_Store
 .env*
 *.log
-st-mancho/memory/
-st-mancho/versions/vault/
-dist/
-test-results/
+studio/memory/
+studio/versions/vault/

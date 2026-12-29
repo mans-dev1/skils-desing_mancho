@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 10 Вернуть версию
+  short_description: Сверить снимок и конфликты перед восстановлением
+  default_prompt: $studio-10
+policy:
+  allow_implicit_invocation: false

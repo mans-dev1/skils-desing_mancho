@@ -1,92 +1,74 @@
-# ST Mancho
+# Studio
 
-Дизайн-скилл для **Claude Code** и **Codex**. Создаёт интерфейсы, дорабатывает существующие экраны и проверяет вёрстку. Внутри — правила Studio, исходники Liquid Glass и три примера, которые открываются без сервера.
+Дизайн-скилл для **Claude Code**, **Codex** и **Antigravity** на Windows. 10 команд, 43 готовых эффекта с исходным кодом, правила и проверка результата.
 
-**Тоҷикӣ** · Барои насб як фармони системаи худро иҷро кунед. Баъд дар лоиҳа чати нав кушоед ва `/st-mancho` ё `$st-mancho` нависед.
+![Страница, собранная командой /studio-08](docs/iskanderkul.jpg)
 
-## 1. Установите одной командой
+## Установка · Насб
 
-Нужны Git, Python 3.10+ и хотя бы один клиент. Откройте терминал от обычного пользователя. Выберите **одну** строку для своей системы.
+Откройте PowerShell и вставьте одну строку. Права администратора не нужны.
 
-**Windows · PowerShell** — папка `D:\desing-mancho`. Если диска D нет, установщик использует домашнюю папку.
+PowerShell-ро кушоед ва ҳамин як сатрро гузоред. Ҳамааш худкор насб мешавад.
 
 ```powershell
-$p = if (Test-Path 'D:\') { 'D:\desing-mancho' } else { "$HOME\desing-mancho" }; git clone https://github.com/mans-dev1/skils-desing_mancho.git "$p"; if ($LASTEXITCODE -eq 0) { python -B "$p\install.py" }
+irm https://raw.githubusercontent.com/mans-dev1/skils-desing_mancho/main/install.ps1 | iex
 ```
 
-**MacBook · Terminal** — папка `~/desing-mancho`.
+Установщик скачает Studio (около 40 МБ) в `%LOCALAPPDATA%\Studio` и подключит все 10 команд к трём приложениям. Если нет Python 3.13, он поставит его через winget для текущего пользователя. Настройки приложений не меняются. Если навык с таким именем уже есть, установщик остановится и ничего не тронет.
 
-```bash
-git clone https://github.com/mans-dev1/skils-desing_mancho.git "$HOME/desing-mancho" && python3 -B "$HOME/desing-mancho/install.py"
-```
-
-[Скачать ZIP без Git](https://github.com/mans-dev1/skils-desing_mancho/archive/refs/heads/main.zip) · Распакуйте в постоянную папку, откройте в ней терминал и выполните `python -B install.py` или `python3 -B install.py` на Mac.
-
-Увидите `Codex OK` и `Claude Code OK`. Две ссылки ведут к одной папке навыка. Оставьте её на месте. Установщик не меняет настройки клиентов, не загружает пакеты npm и не перезаписывает чужие навыки.
-
-## 2. Откройте проект и начните новый чат
-
-**Claude Code**
+Затем откройте **новый чат** в папке проекта.
 
 ```text
-/st-mancho улучши корзину. Сохрани цены и поведение. Проверь экран на 390 px.
+/studio-04 оживи первый экран и прокрутку
 ```
 
-**Codex**
+В Codex вместо `/` пишите `$`.
 
 ```text
-$st-mancho создай страницу товара. Используй Liquid Glass для выбора варианта. Без рекламных фраз.
+$studio-08 создай сайт для пекарни
 ```
 
-**Санҷиш бе тағйир додани код**
+## 10 команд
 
-```text
-$st-mancho санҷ [14] саҳифаи пардохтро дар телефон. Танҳо мушкилотро навис.
-```
-
-Без описания — полный редизайн открытого интерфейса. Для списка режимов напишите `/st-mancho меню` или `$st-mancho меню`. Можно открыть [st-mancho/menu.html](st-mancho/menu.html) из скачанной папки, выбрать режим и скопировать готовую команду.
-
-## 3. Посмотрите примеры
-
-Откройте нужный `index.html` **локально**. В примерах вымышленные данные, без реальных платежей и отправки на сервер.
-
-[**Лист**](st-mancho/examples/mobile/index.html) · Выберите вес чая, проверьте сумму и очистите корзину.
-
-![Карточка горного улуна с выбором веса](docs/tea.png)
-
-[**Радар**](st-mancho/examples/dashboard/index.html) · Отфильтруйте вылеты по статусу. Фильтр сохраняется в адресной строке.
-
-![Табло вылетов с фильтрами и номерами выходов](docs/dashboard.png)
-
-[**Манзара**](st-mancho/examples/glass/index.html) · Переключите свет на постере «Сарез» и скачайте SVG. Вкладки и кнопка используют Liquid Glass.
-
-![Постер Сарез с выбором времени суток и скачиванием SVG](docs/glass.png)
-
-## Что внутри
-
-| Задача | Файлы |
+| Команда | Что делает |
 |---|---|
-| Создание, редизайн, точечная правка, анимация, ускорение и аудит | [10 режимов](st-mancho/workflow.md) · [25 тем](st-mancho/library/topics.json) |
-| Сетка, отступы, типографика и короткие подписи | [Правила](st-mancho/references/spacing-copy.md) · [Frontend](st-mancho/references/frontend.md) |
-| Подбор элементов, адаптация и проверка | [9 групп UI](st-mancho/library/ui.json) · [90 ссылок на источники](st-mancho/library/catalog.json) |
-| Стеклянные кнопки, вкладки, меню, слайдеры, поиск и диалоги | [Исходники React 19](st-mancho/components/liquid-glass) · [Подключение](st-mancho/references/liquid-glass.md) · [API](st-mancho/references/glass/components.md) |
-| Снимки отдельных файлов и возврат версии | [Инструкция](st-mancho/versions/README.md) |
+| `/studio` | Полный редизайн всех экранов |
+| `/studio-02` | Улучшить дизайн, сохранив стиль |
+| `/studio-03` | Найти причину ошибки и исправить |
+| `/studio-04` | Анимации и эффекты |
+| `/studio-05` | Ускорить, с замерами до и после |
+| `/studio-06` | Проверить проект без изменений |
+| `/studio-07` | Обновить библиотеку Studio |
+| `/studio-08` | Создать новый проект |
+| `/studio-09` | Своё задание обычными словами |
+| `/studio-10` | Вернуть предыдущую версию |
 
-Каталог содержит ссылки и правила выбора. Готовый код Liquid Glass включён в пакет. Для переноса этих React-компонентов в приложение нужны Tailwind CSS 4 и совместимые пакеты UI SDK. Сам навык работает и в проектах с другим стеком.
+У каждой команды свой порядок шагов и условие готовности. Агент подбирает эффект из каталога, переносит его код в проект, проверяет результат программой и смотрит на экран.
 
-## Проверка, обновление и отключение
+## Эффекты
 
-В терминале откройте папку `desing-mancho`. На Mac замените `python` на `python3`.
+Все 43 можно посмотреть без интернета:
 
-| Действие | Команда |
-|---|---|
-| Проверить обе ссылки и маршрутизатор | `python -B install.py check` |
-| Показать режимы без запуска модели | `python -B st-mancho/studio.py menu` |
-| Проверить выбор Liquid Glass | `python -B st-mancho/studio.py route improve --ui 44` |
-| Обновить чистую Git-копию | `git pull --ff-only` и затем `python -B install.py check` |
-| Восстановить отсутствующую ссылку | `python -B install.py` |
-| Убрать только ссылки на эту копию | `python -B install.py remove` |
+```powershell
+start "$env:LOCALAPPDATA\Studio\library\gallery\index.html"
+```
 
-Если команда не появилась, откройте новую сессию клиента. Сверьте пути с выводом `check`. По умолчанию это [`~/.agents/skills/st-mancho`](https://developers.openai.com/codex/skills/) и [`~/.claude/skills/st-mancho`](https://code.claude.com/docs/en/skills). Для Claude Code учитывается `CLAUDE_CONFIG_DIR`. Если папка занята, проверьте её содержимое и источник. Другой навык установщик не тронет.
+Семь эффектов работают в любом проекте без зависимостей. Остальные рассчитаны на React и Tailwind CSS 4, части из них нужен пакет `motion`. Агент сообщит, если чего-то не хватает.
 
-[Проверки пакета](.github/workflows/verify.yml) · [Сборка примеров и лицензии](docs/sources.md) · [Liquid Glass от Bilal Abdullah Gürşen](https://github.com/bilalgursen/liquid-glass)
+Пример страницы лежит в [examples/iskanderkul.html](examples/iskanderkul.html). Скачайте файл и откройте в браузере.
+
+## Обновить и удалить
+
+Обновление — та же строка установки. Сохранённые версии проектов и предпочтения остаются.
+
+Убрать команды из приложений:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\Studio\install.ps1" -Remove
+```
+
+Папка `%LOCALAPPDATA%\Studio` останется, в ней хранятся сохранённые версии ваших файлов. Удалите её вручную, если они не нужны.
+
+## Для разработчиков
+
+[Проверки](.github/workflows/verify.yml) запускаются на Windows при каждом push: установка, обновление, конфликт имён, тесты и открытие каждого эффекта в Chrome. Лицензии сторонних проектов перечислены в [THIRD-PARTY.md](THIRD-PARTY.md).

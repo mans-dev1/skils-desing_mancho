@@ -1,0 +1,1881 @@
+[
+ {
+  "repo": "flohoeller/affectui",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "UI агентов, ход операций и подтверждения",
+  "package": null,
+  "original": [
+   "https://github.com/flohoeller/affectui",
+   "https://t.co/hf7pgxU6Rn"
+  ],
+  "url": "https://github.com/flohoeller/affectui",
+  "license": "MIT",
+  "version": "d822aaa098fdfc8d7406e5a753c3cc5449de6154",
+  "status": "source-pack",
+  "sha256": "dc6dfab05d28dcc95fa6b4a652b118cc78114f4125835982b693889acc9a1691",
+  "hashOf": "pack",
+  "title": "GitHub - flohoeller/affectui: UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, i",
+  "licenseUrl": "https://raw.githubusercontent.com/flohoeller/affectui/d822aaa098fdfc8d7406e5a753c3cc5449de6154/LICENSE",
+  "pack": "packs/flohoeller_affectui-d822aaa098fdfc8d.zip",
+  "files": 130
+ },
+ {
+  "repo": "prathameshagrawal/design-anti-slop",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Иерархия секций, борьба с повторами",
+  "package": null,
+  "original": [
+   "https://github.com/prathameshagrawal/design-anti-slop",
+   "https://t.co/888cazHRed"
+  ],
+  "url": "https://github.com/prathameshagrawal/design-anti-slop",
+  "license": "review",
+  "version": "5937afd3cd2fd271d0655bf166c1e115dc817f4c",
+  "status": "reference-only",
+  "title": "GitHub - prathameshagrawal/design-anti-slop: A Claude skill that stops AI-generated design from looking like AI-generated design. · GitHub"
+ },
+ {
+  "repo": "pbakaus/impeccable",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Самокритика, контраст, визуальная иерархия",
+  "package": null,
+  "original": [
+   "https://github.com/pbakaus/impeccable",
+   "https://t.co/mf9ZvqvC63"
+  ],
+  "url": "https://github.com/pbakaus/impeccable",
+  "license": "Apache-2.0",
+  "version": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
+  "status": "source-pack",
+  "sha256": "e5c86e792365bab587fad5a9ef7e9e9ecf2a60650f966f5363a92b69c62ce978",
+  "hashOf": "pack",
+  "title": "GitHub - pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/pbakaus/impeccable/627cccb231eb9d83bd38ef8bcdbbae0fca7d3048/LICENSE",
+  "pack": "packs/pbakaus_impeccable-627cccb231eb9d83.src.zip",
+  "files": 1276
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "UX, палитры, типографика и паттерны",
+  "package": null,
+  "original": [
+   "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "https://t.co/Mjx9y9FLda"
+  ],
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "license": "MIT",
+  "version": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+  "status": "source-pack",
+  "sha256": "f184708bf23373b28aa78a8a456180f454753b5822abb92744b1779d3fc5772f",
+  "hashOf": "pack",
+  "title": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6/LICENSE",
+  "pack": "packs/nextlevelbuilder_ui-ux-pro-max-skill-c5bf3c9af7498dd3.zip",
+  "files": 304
+ },
+ {
+  "repo": "Leonxlnx/taste-skill",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Первый экран и ритм лендингов",
+  "package": null,
+  "original": [
+   "https://github.com/Leonxlnx/taste-skill",
+   "https://t.co/t1MTPg5HiC"
+  ],
+  "url": "https://github.com/Leonxlnx/taste-skill",
+  "license": "MIT",
+  "version": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+  "status": "source-pack",
+  "sha256": "1df1e586cf19a8973257e952590828d9fe53e3679c304ec2f6d3145b7e217996",
+  "hashOf": "pack",
+  "title": "GitHub - Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/033b4aa63209158a6a8dd90c8a20bc2e782efbca/LICENSE",
+  "pack": "packs/Leonxlnx_taste-skill-033b4aa63209158a.src.zip",
+  "files": 101
+ },
+ {
+  "repo": "LeoStehlik/no-slop-ui",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Плотные дашборды и таблицы",
+  "package": null,
+  "original": [
+   "https://github.com/LeoStehlik/no-slop-ui",
+   "https://t.co/Scw5B5Qik5"
+  ],
+  "url": "https://github.com/LeoStehlik/no-slop-ui",
+  "license": "MIT",
+  "version": "50a6a729f009597b3d1b992af475c455bec777ba",
+  "status": "source-pack",
+  "sha256": "e267bce63aa243ea2f66342433a7122eb15457ffe833559ba8329d9434d13a67",
+  "hashOf": "pack",
+  "title": "GitHub - LeoStehlik/no-slop-ui: Spot buried actions and hard-to-scan tables in AI-generated UI. A frontend design and review skill for Codex, Claude Code, OpenClaw and Cursor. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/LeoStehlik/no-slop-ui/50a6a729f009597b3d1b992af475c455bec777ba/LICENSE",
+  "pack": "packs/LeoStehlik_no-slop-ui-50a6a729f009597b.zip",
+  "files": 18
+ },
+ {
+  "repo": "anthropics/skills",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Frontend design и тестирование интерфейсов",
+  "package": null,
+  "original": [
+   "https://github.com/anthropics/skills",
+   "https://t.co/WcRO4QkXtA"
+  ],
+  "url": "https://github.com/anthropics/skills",
+  "license": "review",
+  "version": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "status": "reference-only",
+  "title": "GitHub - anthropics/skills: Public repository for Agent Skills · GitHub"
+ },
+ {
+  "repo": "agshinrajabov/no-slop-design",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Выбор направления по референсам",
+  "package": null,
+  "original": [
+   "https://github.com/agshinrajabov/no-slop-design",
+   "https://t.co/bbRXzdhXnN"
+  ],
+  "url": "https://github.com/agshinrajabov/no-slop-design",
+  "license": "MIT",
+  "version": "ae2ecc20970ff982a7f2cc7b145d859e1df9ef21",
+  "status": "source-pack",
+  "sha256": "24d3f291573875ea09ea753fc9164fc1465932d04b847c9e3a7ca7f2e6b8f0b2",
+  "hashOf": "pack",
+  "title": "GitHub - agshinrajabov/no-slop-design: A design skill for coding agents: research, a real moodboard, design tokens and platform rules — so the output does not read as AI-generated. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/agshinrajabov/no-slop-design/ae2ecc20970ff982a7f2cc7b145d859e1df9ef21/LICENSE",
+  "pack": "packs/agshinrajabov_no-slop-design-ae2ecc20970ff982.zip",
+  "files": 42
+ },
+ {
+  "repo": "Nutlope/hallmark",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Фирменная композиция и CTA",
+  "package": null,
+  "original": [
+   "https://github.com/Nutlope/hallmark",
+   "https://t.co/0cDe6HVs3b"
+  ],
+  "url": "https://github.com/Nutlope/hallmark",
+  "license": "MIT",
+  "version": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+  "status": "source-pack",
+  "sha256": "abc2d932b09ca3428137ad3f47441e503ea4f9b9ca92ead117f575f60b0233b7",
+  "hashOf": "pack",
+  "title": "GitHub - Nutlope/hallmark: Anti-AI-slop design skill for Claude Code, Cursor, and Codex. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/Nutlope/hallmark/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE",
+  "pack": "packs/Nutlope_hallmark-04977e15f3dfd6ee.src.zip",
+  "files": 111
+ },
+ {
+  "repo": "emilkowalski/skills",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Тайминг анимации и реакция на ввод",
+  "package": null,
+  "original": [
+   "https://github.com/emilkowalski/skills",
+   "https://t.co/5z4O3QVf8H"
+  ],
+  "url": "https://github.com/emilkowalski/skills",
+  "license": "MIT",
+  "version": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+  "status": "source-pack",
+  "sha256": "73d368774b606c7fb2f3f09d57bff054dbfefc544e45ee4bb8f84b766a34272d",
+  "hashOf": "pack",
+  "title": "GitHub - emilkowalski/skills: Skills for Designers and Engineers. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/emilkowalski/skills/3ee2f065beba5b627beba0217d79d17b9c2a8423/LICENSE",
+  "pack": "packs/emilkowalski_skills-3ee2f065beba5b62.zip",
+  "files": 37
+ },
+ {
+  "repo": "phaserjs/phaser",
+  "kind": "tool",
+  "platform": "WebGL",
+  "purpose": "2D, сцены и спрайты",
+  "package": "phaser",
+  "original": [
+   "github.com/phaserjs/phaser"
+  ],
+  "url": "https://github.com/phaserjs/phaser",
+  "license": "MIT",
+  "version": "f23171b8caf432b53c2600fe4bfdb40a608ea08e",
+  "status": "lab-present",
+  "sha256": "e607541fd78e9442f052e5b1712e75024b9c671e84e68c9ac3abab42388997a0",
+  "hashOf": "page",
+  "title": "GitHub - phaserjs/phaser: Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/phaserjs/phaser/f23171b8caf432b53c2600fe4bfdb40a608ea08e/LICENSE.md",
+  "lab": [
+   {
+    "name": "phaser",
+    "version": "4.3.0",
+    "license": "MIT",
+    "sha256": "847a9d237fc88d212dcd10711db5416eb4d6cc0dde5cd218f2bcf02372e47228"
+   }
+  ]
+ },
+ {
+  "repo": "phaserjs/template-vite",
+  "kind": "ui",
+  "platform": "Vite",
+  "purpose": "Шаблон проекта Phaser, проверить major движка",
+  "package": null,
+  "original": [
+   "https://github.com/phaserjs/templты-ты"
+  ],
+  "url": "https://github.com/phaserjs/template-vite",
+  "license": "MIT",
+  "version": "bf90a1f4940d74e0f60f9c585024c744a21f86d4",
+  "status": "source-pack",
+  "sha256": "e4097aad749e00f6aa9ce5259238440f9b621df2b3a2cf5332f374ac3dd34d7e",
+  "hashOf": "pack",
+  "title": "GitHub - phaserjs/template-vite: A Phaser 3 project template that uses Vite for bundling · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/phaserjs/template-vite/bf90a1f4940d74e0f60f9c585024c744a21f86d4/LICENSE",
+  "pack": "packs/phaserjs_template-vite-bf90a1f4940d74e0.zip",
+  "files": 12
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "kind": "tool",
+  "platform": "WebGL",
+  "purpose": "3D-сцены и материалы",
+  "package": "three",
+  "original": [
+   "https://github.com/mrdoob/three.js",
+   "https://github.com/mrdoob/three.js"
+  ],
+  "url": "https://github.com/mrdoob/three.js",
+  "license": "MIT",
+  "version": "6b5476eac1df93b549aa3667671dbf81b0da71e1",
+  "status": "lab-present",
+  "sha256": "85ef2a6785ddf853d441c633a4b27ec30bd1bb3e0212a2669b5991d78a5f0f3e",
+  "hashOf": "page",
+  "title": "GitHub - mrdoob/three.js: JavaScript 3D Library. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/mrdoob/three.js/6b5476eac1df93b549aa3667671dbf81b0da71e1/LICENSE",
+  "lab": [
+   {
+    "name": "three",
+    "version": "0.188.0",
+    "license": "MIT",
+    "sha256": "6595de72a88438f4ce1798ec9ac5b668eb9b0ba5a10d444b1b5af08e8f171196"
+   }
+  ]
+ },
+ {
+  "repo": "CloudAI-X/threejs-skills",
+  "kind": "guide",
+  "platform": "Three.js",
+  "purpose": "Камера, свет, шейдеры",
+  "package": null,
+  "original": [
+   "https://github.com/CloudAI-X/threникаких навыков"
+  ],
+  "url": "https://github.com/CloudAI-X/threejs-skills",
+  "license": "MIT",
+  "version": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+  "status": "source-pack",
+  "sha256": "3f35540c4bbc42bccb04074598adee0e6cdf04633bcd6761acb07ebf11e9a8f9",
+  "hashOf": "pack",
+  "title": "GitHub - CloudAI-X/threejs-skills · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/CloudAI-X/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/LICENSE",
+  "pack": "packs/CloudAI-X_threejs-skills-9dd1234d3a3bbc23.zip",
+  "files": 20
+ },
+ {
+  "repo": "aseprite/aseprite",
+  "kind": "tool",
+  "platform": "Desktop",
+  "purpose": "Пиксельная графика, коммерческий редактор",
+  "package": null,
+  "original": [
+   "https://github.com/aseprite/aseprите"
+  ],
+  "url": "https://github.com/aseprite/aseprite",
+  "license": "review",
+  "version": "5297baa419578a6661d53b1df62b6d68d548f8dd",
+  "status": "reference-only",
+  "sha256": "681e1bfb9a39fdbfe2f720b32533ff7542a21fffed6a31fb8c2fb1cd49b0121e",
+  "hashOf": "page",
+  "title": "GitHub - aseprite/aseprite: Animated sprite editor & pixel art tool (Windows, macOS, Linux) · GitHub"
+ },
+ {
+  "repo": "Orama-Interactive/Pixelorama",
+  "kind": "tool",
+  "platform": "Desktop",
+  "purpose": "Пиксельные спрайты",
+  "package": null,
+  "original": [
+   "https://github.com/Orama-Interactive/Pixelorama"
+  ],
+  "url": "https://github.com/Orama-Interactive/Pixelorama",
+  "license": "MIT",
+  "version": "f335ce33ea7c1cf322b796b5f6282408cff25399",
+  "status": "reference-only",
+  "sha256": "d5a7ef3e8d262edc3d0e8fd34c97e9ecc8c0ab54a1000d8455756115743cd1f8",
+  "hashOf": "page",
+  "title": "GitHub - Orama-Interactive/Pixelorama: Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animatio",
+  "licenseUrl": "https://raw.githubusercontent.com/Orama-Interactive/Pixelorama/f335ce33ea7c1cf322b796b5f6282408cff25399/LICENSE"
+ },
+ {
+  "repo": "mapeditor/tiled",
+  "kind": "tool",
+  "platform": "Desktop",
+  "purpose": "Тайловые карты TMX",
+  "package": null,
+  "original": [
+   "https://github.com/mapeditor/tiled"
+  ],
+  "url": "https://github.com/mapeditor/tiled",
+  "license": "review",
+  "version": "16425af0e532cfdc64b067a6e05ffbcbe035cd45",
+  "status": "reference-only",
+  "sha256": "3b013273c53bd5db4858e3b27933417c7ddf912355ab6e8d1062c3628b7c9cca",
+  "hashOf": "page",
+  "title": "GitHub - mapeditor/tiled: Flexible level editor · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/mapeditor/tiled/16425af0e532cfdc64b067a6e05ffbcbe035cd45/COPYING"
+ },
+ {
+  "repo": "deepnight/ldtk",
+  "kind": "tool",
+  "platform": "Desktop",
+  "purpose": "Дизайн уровней и сущности",
+  "package": null,
+  "original": [
+   "https://github.com/deepnight/ldtk"
+  ],
+  "url": "https://github.com/deepnight/ldtk",
+  "license": "MIT",
+  "version": "2b7b5512f2f88fa281cb6492debbb26ead7838d4",
+  "status": "reference-only",
+  "sha256": "324543bb03a4c24e5afd8fdd341442923bb0a59d663297c14263bc128a9a714f",
+  "hashOf": "page",
+  "title": "GitHub - deepnight/ldtk: Modern, lightweight and efficient 2D level editor · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/deepnight/ldtk/2b7b5512f2f88fa281cb6492debbb26ead7838d4/LICENSE"
+ },
+ {
+  "repo": "liabru/matter-js",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "2D, столкновения",
+  "package": "matter-js",
+  "original": [
+   "https://github.com/liabru/matter-js"
+  ],
+  "url": "https://github.com/liabru/matter-js",
+  "license": "MIT",
+  "version": "b8ee71cd7f9b49f53639ddaedd6254f1929bcbe5",
+  "status": "lab-present",
+  "sha256": "d92aa525dd576756c330847b309c7795c73d45a0441c7e9655afa0f8f2b63ae9",
+  "hashOf": "page",
+  "title": "GitHub - liabru/matter-js: a 2D rigid body physics engine for the web ▲● ■ · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/liabru/matter-js/b8ee71cd7f9b49f53639ddaedd6254f1929bcbe5/LICENSE",
+  "lab": [
+   {
+    "name": "matter-js",
+    "version": "0.20.0",
+    "license": "MIT",
+    "sha256": "4d8aa6501b2c06e2c1c46bdf294050096cc18631588810d19b451f8590e2ad9e"
+   }
+  ]
+ },
+ {
+  "repo": "dimforge/rapier",
+  "kind": "tool",
+  "platform": "WASM",
+  "purpose": "Физика 2D/3D, фиксированный шаг",
+  "package": "@dimforge/rapier2d-compat,@dimforge/rapier3d-compat",
+  "original": [
+   "https://github.com/dimforge/rapier"
+  ],
+  "url": "https://github.com/dimforge/rapier",
+  "license": "Apache-2.0",
+  "version": "475caa3ff4646fd9a796b67d14116256f4962bc7",
+  "status": "lab-present",
+  "sha256": "95078f0ef0d62a63ed97893b31990c7750105130a616edcc9af5230cbfa210ec",
+  "hashOf": "page",
+  "title": "GitHub - dimforge/rapier: 2D and 3D physics engines focused on performance. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/dimforge/rapier/475caa3ff4646fd9a796b67d14116256f4962bc7/LICENSE",
+  "lab": [
+   {
+    "name": "@dimforge/rapier2d-compat",
+    "version": "0.21.0",
+    "license": "Apache-2.0",
+    "sha256": "dfd10a03d266c251128ca7c70efca51219b90a5098b1c8c11dfc049d05931933"
+   },
+   {
+    "name": "@dimforge/rapier3d-compat",
+    "version": "0.21.0",
+    "license": "Apache-2.0",
+    "sha256": "5abcda69edc27faac2516ab958bf3bb8b1f912ee1e47df4d2b9aea67535a20b3"
+   }
+  ]
+ },
+ {
+  "repo": "qiao/PathFinding.js",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Поиск маршрутов в сетке",
+  "package": "pathfinding",
+  "original": [
+   "https://github.com/qiao/PathFinding.js"
+  ],
+  "url": "https://github.com/qiao/PathFinding.js",
+  "license": "review",
+  "version": "2904a9afba483c02b5a61eb60fefd63e9b2db78c",
+  "status": "lab-present",
+  "sha256": "25ac5e2ca4ef4b63d36ca3763778fd06a7e220204e5fc3395e5a46049df8d73a",
+  "hashOf": "page",
+  "title": "GitHub - qiao/PathFinding.js: A comprehensive path-finding library for grid based games · GitHub",
+  "lab": [
+   {
+    "name": "pathfinding",
+    "version": "0.4.18",
+    "license": null,
+    "sha256": "17609851c7ca364168f98b1fea91d09dc6f65f50dcbcaafcea869edc7548010e"
+   }
+  ]
+ },
+ {
+  "repo": "jakesgordon/javascript-state-machine",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Переходы поведения врага",
+  "package": "javascript-state-machine",
+  "original": [
+   "https://github.com/jakesgordon/javascript-state-machine"
+  ],
+  "url": "https://github.com/jakesgordon/javascript-state-machine",
+  "license": "MIT",
+  "version": "2ae84bbbaad13103be43b3e0a24c077002e2301a",
+  "status": "lab-present",
+  "sha256": "aa0b90198aa5d756f3f170afc9e219170dd409fc3400ae0a313b6c2e6b6f2d43",
+  "hashOf": "page",
+  "title": "GitHub - jakesgordon/javascript-state-machine: A javascript finite state machine library · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/jakesgordon/javascript-state-machine/2ae84bbbaad13103be43b3e0a24c077002e2301a/LICENSE",
+  "lab": [
+   {
+    "name": "javascript-state-machine",
+    "version": "3.1.0",
+    "license": "MIT",
+    "sha256": "d2a8cda3f6096fd4496e8b569e7778ce3a7cebb0383e2349f7dd29d543d9a4e5"
+   }
+  ]
+ },
+ {
+  "repo": "tweenjs/tween.js",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Движение камеры и отклик",
+  "package": "@tweenjs/tween.js",
+  "original": [
+   "https://github.com/tweenjs/tween.js"
+  ],
+  "url": "https://github.com/tweenjs/tween.js",
+  "license": "MIT",
+  "version": "09f2a635d7021d4f0c6be50a182ebc5be79ee2ba",
+  "status": "lab-present",
+  "sha256": "b64493bfecf91f5174a53633c4ea3f45df0ff5b785a080fac7939311da74d793",
+  "hashOf": "page",
+  "title": "GitHub - tweenjs/tween.js: JavaScript/TypeScript animation engine · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/tweenjs/tween.js/09f2a635d7021d4f0c6be50a182ebc5be79ee2ba/LICENSE",
+  "lab": [
+   {
+    "name": "@tweenjs/tween.js",
+    "version": "25.0.0",
+    "license": "MIT",
+    "sha256": "866db5e4b761dd50ccdc0aadcbccadb01f3491231b57047e8322bdcc68d11f3a"
+   }
+  ]
+ },
+ {
+  "repo": "pixijs-userland/particle-emitter",
+  "kind": "tool",
+  "platform": "PixiJS",
+  "purpose": "Частицы, ограничивать число",
+  "package": "@pixi/particle-emitter",
+  "original": [
+   "https://github.com/pixijs-userland/излучатель частиц"
+  ],
+  "url": "https://github.com/pixijs-userland/particle-emitter",
+  "license": "MIT",
+  "version": "0fffdd9d18cabd99e5ee1d5dc94136613d5fcb04",
+  "status": "lab-present",
+  "sha256": "8f53950aacc2ad9c0851717f2818d4d602f026647e0bf8f1c27aa33e95961251",
+  "hashOf": "page",
+  "title": "GitHub - pixijs-userland/particle-emitter: A particle system for PixiJS · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/pixijs-userland/particle-emitter/0fffdd9d18cabd99e5ee1d5dc94136613d5fcb04/LICENSE",
+  "lab": [
+   {
+    "name": "@pixi/particle-emitter",
+    "version": "5.0.10",
+    "license": "MIT",
+    "sha256": "535f618e85ae6fcca5db4fc4dc53bf87a43c945109e7603d123d885a504bb5ac"
+   }
+  ]
+ },
+ {
+  "repo": "goldfire/howler.js",
+  "kind": "tool",
+  "platform": "WebAudio",
+  "purpose": "Пространственный звук",
+  "package": "howler",
+  "original": [
+   "https://github.com/goldfire/howleр.дж"
+  ],
+  "url": "https://github.com/goldfire/howler.js",
+  "license": "MIT",
+  "version": "1d3053576a860e9854645493ad6c4a72c6cc6e45",
+  "status": "lab-present",
+  "sha256": "f32cbc609d7187e6f0193ef24e7337836eb5f1e5fc9dd30508a66e0793b6b7d0",
+  "hashOf": "page",
+  "title": "GitHub - goldfire/howler.js: Javascript audio library for the modern web. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/goldfire/howler.js/1d3053576a860e9854645493ad6c4a72c6cc6e45/LICENSE.md",
+  "lab": [
+   {
+    "name": "howler",
+    "version": "2.2.4",
+    "license": "MIT",
+    "sha256": "ce83d9b29854c303005eaca42a1be40759c24cb0edbe156c6cf830e1eb412892"
+   }
+  ]
+ },
+ {
+  "repo": "grumdrig/jsfxr",
+  "kind": "ui",
+  "platform": "WebAudio",
+  "purpose": "Синтез ретроэффектов",
+  "package": null,
+  "original": [
+   "https://github.com/grumdrig/jsfxr"
+  ],
+  "url": "https://github.com/grumdrig/jsfxr",
+  "license": "review",
+  "version": "62fbd7ab0705a62606fda36f1cb9bde7cabd2080",
+  "status": "reference-only",
+  "title": "GitHub - grumdrig/jsfxr: Dead easy game sound effects generator. A port of sfxr to HTML5. · GitHub"
+ },
+ {
+  "repo": "microsoft/playwright",
+  "kind": "tool",
+  "platform": "Node",
+  "purpose": "Фоновые проверки браузера",
+  "package": "playwright",
+  "original": [
+   "https://github.com/microsoft/playРайт"
+  ],
+  "url": "https://github.com/microsoft/playwright",
+  "license": "Apache-2.0",
+  "version": "602ecb864aa7e1c362406cc23ed9820346c556d1",
+  "status": "lab-present",
+  "sha256": "33c9877bdcaaa1b6b3967f1890ff31028edfb50778bf0f6eb4389e8f6eb77540",
+  "hashOf": "page",
+  "title": "GitHub - microsoft/playwright: Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/microsoft/playwright/602ecb864aa7e1c362406cc23ed9820346c556d1/LICENSE",
+  "lab": [
+   {
+    "name": "playwright",
+    "version": "1.66.1",
+    "license": "Apache-2.0",
+    "sha256": "0916212dc72719f4d1665a95a1b3ae56224c4c710ac0288b5aceb814b3d4d228"
+   }
+  ]
+ },
+ {
+  "repo": "vitejs/vite",
+  "kind": "tool",
+  "platform": "Node",
+  "purpose": "Сборка и локальная разработка",
+  "package": "vite",
+  "original": [
+   "https://github.com/vitejs/vite"
+  ],
+  "url": "https://github.com/vitejs/vite",
+  "license": "MIT",
+  "version": "744c1c3c6a98234674b51a081467c4c17e16337f",
+  "status": "lab-present",
+  "sha256": "3baef3b78b2b143b0d8717988df8a287b5d417a229bf511f2f69f94883e77a85",
+  "hashOf": "page",
+  "title": "GitHub - vitejs/vite: Next generation frontend tooling. It's fast! · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/vitejs/vite/744c1c3c6a98234674b51a081467c4c17e16337f/LICENSE",
+  "lab": [
+   {
+    "name": "vite",
+    "version": "8.4.6",
+    "license": "MIT",
+    "sha256": "4dadcc20c3bbeeca854ba0d56322790851062697dbf2d2a812ee6de4317c3441"
+   }
+  ]
+ },
+ {
+  "repo": "electron/electron",
+  "kind": "tool",
+  "platform": "Desktop",
+  "purpose": "Упаковка веб-приложений",
+  "package": null,
+  "original": [
+   "https://github.com/electron/electрон"
+  ],
+  "url": "https://github.com/electron/electron",
+  "license": "MIT",
+  "version": "54b8578b4db6f629df14f2ee884235863ef710c8",
+  "status": "reference-only",
+  "sha256": "3dfdbf25efef7b63eaceaec334359e1a5a8c8747cfef0ca96279789aea93f31a",
+  "hashOf": "page",
+  "title": "GitHub - electron/electron: :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/electron/electron/54b8578b4db6f629df14f2ee884235863ef710c8/LICENSE"
+ },
+ {
+  "repo": "itchio/butler",
+  "kind": "tool",
+  "platform": "CLI",
+  "purpose": "Публикация itch.io только по поручению",
+  "package": null,
+  "original": [
+   "https://github.com/itchio/butler"
+  ],
+  "url": "https://github.com/itchio/butler",
+  "license": "MIT",
+  "version": "92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b",
+  "status": "reference-only",
+  "sha256": "c8557db8240dd77b27c7629ed3fa22630185b5d96c772015a195152878b6f75b",
+  "hashOf": "page",
+  "title": "GitHub - itchio/butler: 🎩 Command-line itch.io helper · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/itchio/butler/92d7dd6bad8d9db11d9b23dcf8a9d0c1f3a11a1b/LICENSE"
+ },
+ {
+  "repo": "motion-canvas/motion-canvas",
+  "kind": "tool",
+  "platform": "TS",
+  "purpose": "Графика на временной шкале",
+  "package": "@motion-canvas/core,@motion-canvas/2d",
+  "original": [
+   "https://github.com/motion-canvas/анимационный холст"
+  ],
+  "url": "https://github.com/motion-canvas/motion-canvas",
+  "license": "MIT",
+  "version": "7b91435c301d530351dcf5ebb91dd139c002e405",
+  "status": "lab-present",
+  "sha256": "27cf30eb81bc7ca83b20180917d764685a50d8854cfb61bb7046929942515cf9",
+  "hashOf": "page",
+  "title": "GitHub - motion-canvas/motion-canvas: Visualize Your Ideas With Code · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/motion-canvas/motion-canvas/7b91435c301d530351dcf5ebb91dd139c002e405/LICENSE",
+  "lab": [
+   {
+    "name": "@motion-canvas/core",
+    "version": "3.17.2",
+    "license": "MIT",
+    "sha256": "ec6a1d764901b3be0c52cbf67058049a8022952d67f6a1e4a572c75f0e7973c5"
+   },
+   {
+    "name": "@motion-canvas/2d",
+    "version": "3.17.2",
+    "license": "MIT",
+    "sha256": "0b43f9d88d721f875a863dc95458ca56dc8406d4adf2661de1e818b97fdd9caa"
+   }
+  ]
+ },
+ {
+  "repo": "mattdesl/gifenc",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Кодирование GIF",
+  "package": "gifenc",
+  "original": [
+   "https://github.com/mattdesl/gifenc"
+  ],
+  "url": "https://github.com/mattdesl/gifenc",
+  "license": "MIT",
+  "version": "27db5b982dba701ca440b55ea36fad3999040973",
+  "status": "lab-present",
+  "sha256": "d921282244dd8a8faad12897a7407bcd03971e0c8fd206e6fbbdc5f7dab25fb2",
+  "hashOf": "page",
+  "title": "GitHub - mattdesl/gifenc: fast GIF encoding · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/mattdesl/gifenc/27db5b982dba701ca440b55ea36fad3999040973/LICENSE.md",
+  "lab": [
+   {
+    "name": "gifenc",
+    "version": "1.0.3",
+    "license": "MIT",
+    "sha256": "4f2e8d4abc4e3f421211778eb43f915da3a8330cbe607dba8b7004357e08bfc9"
+   }
+  ]
+ },
+ {
+  "repo": "motiondivision/motion",
+  "kind": "tool",
+  "platform": "Web / React",
+  "purpose": "Переходы и жесты · Motion",
+  "package": "motion",
+  "original": [
+   "https://github.com/motiondivision/движение",
+   "http://github.com/motiondivision/motion"
+  ],
+  "url": "https://github.com/motiondivision/motion",
+  "license": "MIT",
+  "version": "48cb2b27b8ab3d16e41752e0017fd3193d959251",
+  "status": "lab-present",
+  "sha256": "11444464b219e5bb9e85c33ec1f9d19fe7fdd150582cef6a6253ed955706697c",
+  "hashOf": "page",
+  "title": "GitHub - motiondivision/motion: A modern animation library for React and JavaScript · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/motiondivision/motion/48cb2b27b8ab3d16e41752e0017fd3193d959251/LICENSE.md",
+  "lab": [
+   {
+    "name": "motion",
+    "version": "15.0.3",
+    "license": "MIT",
+    "sha256": "b55df7002348f35693662a0749c8b04696c6ea6e8d42563936e317f38cd5c3c5"
+   }
+  ]
+ },
+ {
+  "repo": "CreateJS/TweenJS",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Анимация свойств объектов",
+  "package": "@createjs/tweenjs",
+  "original": [
+   "https://github.com/CreateJS/TweenJS"
+  ],
+  "url": "https://github.com/CreateJS/TweenJS",
+  "license": "MIT",
+  "version": "6df2b9ce7e68d3d824cc490b67cab2bc3204810a",
+  "status": "lab-present",
+  "sha256": "63b35ecb5c88d30ccc0dfcea180d1d776a12e1481aa3535f71e88771b18af21b",
+  "hashOf": "page",
+  "title": "GitHub - CreateJS/TweenJS: A simple but powerful tweening / animation library for Javascript. Part of the CreateJS suite of libraries. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/CreateJS/TweenJS/6df2b9ce7e68d3d824cc490b67cab2bc3204810a/LICENSE.txt",
+  "lab": [
+   {
+    "name": "@createjs/tweenjs",
+    "version": "2.0.0-beta.4",
+    "license": "MIT",
+    "sha256": "259db5552efb186afbd83f508a5b6d56867920946ae923be08eb2cc07c2bc0bc"
+   }
+  ]
+ },
+ {
+  "repo": "pmndrs/react-spring",
+  "kind": "tool",
+  "platform": "React",
+  "purpose": "Пружинная модель",
+  "package": "@react-spring/web",
+  "original": [
+   "https://github.com/pmndrs/react-sвесна"
+  ],
+  "url": "https://github.com/pmndrs/react-spring",
+  "license": "MIT",
+  "version": "40c3ce882117b05f8f597e00026ba385d218bc04",
+  "status": "lab-present",
+  "sha256": "be9616caad78a6955ae1369570b47c3dbb696cbc715599fee8bd75950c4ef483",
+  "hashOf": "page",
+  "title": "GitHub - pmndrs/react-spring: ✌️ A spring physics based React animation library · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/pmndrs/react-spring/40c3ce882117b05f8f597e00026ba385d218bc04/LICENSE",
+  "lab": [
+   {
+    "name": "@react-spring/web",
+    "version": "10.1.2",
+    "license": "MIT",
+    "sha256": "a8ec11567b90a312fbc84f6d45d2d5ccf961ddce78ad20e84bc4127572e86da3"
+   }
+  ]
+ },
+ {
+  "repo": "theatre-js/theatre",
+  "kind": "tool",
+  "platform": "Web",
+  "purpose": "Сложные сцены с таймлайном",
+  "package": "@theatre/core",
+  "original": [
+   "https://github.com/theatre-js/theатре"
+  ],
+  "url": "https://github.com/theatre-js/theatre",
+  "license": "Apache-2.0",
+  "version": "6ea82b938ea49609489f6377ded693ccc6ee8f5b",
+  "status": "lab-present",
+  "sha256": "b450c398f49ae907550e8c2ea0008c129f9a749476c33f365414c1f6906d8d18",
+  "hashOf": "page",
+  "title": "GitHub - theatre-js/theatre: Motion design editor for the web · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/theatre-js/theatre/6ea82b938ea49609489f6377ded693ccc6ee8f5b/LICENSE",
+  "lab": [
+   {
+    "name": "@theatre/core",
+    "version": "0.7.2",
+    "license": "Apache-2.0",
+    "sha256": "54d3aff1f53272a664e99d42c8b69c0ee531eaa8734243a641267bff5b27990d"
+   }
+  ]
+ },
+ {
+  "repo": "jonobr1/two.js",
+  "kind": "tool",
+  "platform": "Canvas",
+  "purpose": "Векторная графика",
+  "package": "two.js",
+  "original": [
+   "https://github.com/jonobr1/two.js"
+  ],
+  "url": "https://github.com/jonobr1/two.js",
+  "license": "MIT",
+  "version": "da978f364b29db5c044fad88c57ef875ae4f84b6",
+  "status": "lab-present",
+  "sha256": "668c25ee71ebab0dfb56b7a89bb6beb5ac498e390472e0ee8fbfb6267634530b",
+  "hashOf": "page",
+  "title": "GitHub - jonobr1/two.js: A renderer agnostic two-dimensional drawing api for the web · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/jonobr1/two.js/da978f364b29db5c044fad88c57ef875ae4f84b6/LICENSE",
+  "lab": [
+   {
+    "name": "two.js",
+    "version": "v0.8.26",
+    "license": "MIT",
+    "sha256": "bb1a35888ce9a95bfaee056e2935d03de7a0b5361087772a2dfe3ac408a7a512"
+   }
+  ]
+ },
+ {
+  "repo": "airbnb/lottie-web",
+  "kind": "tool",
+  "platform": "Web",
+  "purpose": "Воспроизведение векторных анимаций",
+  "package": "lottie-web",
+  "original": [
+   "https://github.com/airbnb/lottie-веб"
+  ],
+  "url": "https://github.com/airbnb/lottie-web",
+  "license": "MIT",
+  "version": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+  "status": "lab-present",
+  "sha256": "bdaac1749e84c68471521b6c47585ab687264b8f4d05a4f20bc0a2c961558523",
+  "hashOf": "page",
+  "title": "GitHub - airbnb/lottie-web: Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/ · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/airbnb/lottie-web/bede03d25d232826e0c9dca1733d542d8a7754fb/LICENSE.md",
+  "lab": [
+   {
+    "name": "lottie-web",
+    "version": "5.13.0",
+    "license": "MIT",
+    "sha256": "8a5e80ee2f1919459c838fb6305c5328ca8176e67538e52ef254a21a65e3fc2c"
+   }
+  ]
+ },
+ {
+  "repo": "franciscop/ola",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Интерполяция показателей",
+  "package": "ola",
+  "original": [
+   "https://github.com/franciscop/ola"
+  ],
+  "url": "https://github.com/franciscop/ola",
+  "license": "MIT",
+  "version": "b269059c570405421acfcc55c84b3347cbeb0674",
+  "status": "lab-present",
+  "sha256": "c29685829acbf41582f3398ef49366868691a3af8c1a6e70e0528ae7867802b1",
+  "hashOf": "page",
+  "title": "GitHub - franciscop/ola: 🌊 Smooth animation library for interpolating numbers · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/franciscop/ola/b269059c570405421acfcc55c84b3347cbeb0674/LICENSE",
+  "lab": [
+   {
+    "name": "ola",
+    "version": "1.2.2",
+    "license": "MIT",
+    "sha256": "6aeaadf28f24e2b185cad614569942658e6e4595dbef29246fd4521ee148c8d6"
+   }
+  ]
+ },
+ {
+  "repo": "unconed/mathbox",
+  "kind": "tool",
+  "platform": "WebGL",
+  "purpose": "Математические графики",
+  "package": "mathbox",
+  "original": [
+   "https://github.com/unconed/mathbox"
+  ],
+  "url": "https://github.com/unconed/mathbox",
+  "license": "MIT",
+  "version": "f80933e114ed8051c8182fe09b83837696b4f0e9",
+  "status": "lab-present",
+  "sha256": "45664980e49e90ffc9ab2ae061f536020351790cd1122fd840ecd8af591a1b04",
+  "hashOf": "page",
+  "title": "GitHub - unconed/mathbox: Presentation-quality WebGL math graphing · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/unconed/mathbox/f80933e114ed8051c8182fe09b83837696b4f0e9/LICENSE.md",
+  "lab": [
+   {
+    "name": "mathbox",
+    "version": "2.3.2-rc1",
+    "license": "MIT",
+    "sha256": "272088aa9dcfd54f814223b43b6bbaacb5b030561ed2b5e7e29dc3894f12b2c1"
+   }
+  ]
+ },
+ {
+  "repo": "konvajs/konva",
+  "kind": "tool",
+  "platform": "Canvas",
+  "purpose": "Редактирование объектов",
+  "package": "konva",
+  "original": [
+   "https://github.com/konvajs/konva"
+  ],
+  "url": "https://github.com/konvajs/konva",
+  "license": "MIT",
+  "version": "2e31c02b71ee76f034e808897e91cc85721aeaad",
+  "status": "lab-present",
+  "sha256": "370f303e5662ff3df08034f1dab7ed8a62902dc71d69cae5d627e087ee142360",
+  "hashOf": "page",
+  "title": "GitHub - konvajs/konva: Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transfor",
+  "licenseUrl": "https://raw.githubusercontent.com/konvajs/konva/2e31c02b71ee76f034e808897e91cc85721aeaad/LICENSE",
+  "lab": [
+   {
+    "name": "konva",
+    "version": "10.14.0",
+    "license": "MIT",
+    "sha256": "489e60a40d599b13dc31bd6c12d56e09c6eb13bf50c192a2531ca7aac589f03a"
+   }
+  ]
+ },
+ {
+  "repo": "jeremyckahn/shifty",
+  "kind": "tool",
+  "platform": "JS",
+  "purpose": "Кастомные переходы свойств",
+  "package": "shifty",
+  "original": [
+   "https://github.com/jeremyckahn/shпятьдесят"
+  ],
+  "url": "https://github.com/jeremyckahn/shifty",
+  "license": "MIT",
+  "version": "cfef1157a8f9278e7ca4d4e5723c53faad8ed31e",
+  "status": "lab-present",
+  "sha256": "1b3bcb5f28685ccc9d4a77eacc2694479f0b33d05350fc489b09980cd6235b97",
+  "hashOf": "page",
+  "title": "GitHub - jeremyckahn/shifty: The fastest TypeScript animation engine on the web · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/jeremyckahn/shifty/cfef1157a8f9278e7ca4d4e5723c53faad8ed31e/LICENSE-MIT",
+  "lab": [
+   {
+    "name": "shifty",
+    "version": "3.0.6",
+    "license": "MIT",
+    "sha256": "48ce4562ae61529b044eab15f3635f0ac7a96fbaf4e27443b7af98cdb8c502dc"
+   }
+  ]
+ },
+ {
+  "repo": "lume/lume",
+  "kind": "tool",
+  "platform": "WebGL",
+  "purpose": "Декларативные 3D-сцены",
+  "package": "lume",
+  "original": [
+   "https://github.com/lume/lume"
+  ],
+  "url": "https://github.com/lume/lume",
+  "license": "MIT",
+  "version": "6336e365f1c02af6316017bcd6d7f79bd2efe13b",
+  "status": "lab-present",
+  "sha256": "afaf82fa0111a3f357a14fb0f705a7ea7af6ab7a83e9f22aed1d42f864ff4158",
+  "hashOf": "page",
+  "title": "GitHub - lume/lume: GPU-powered 3D HTML. ✨🧊 <lume-box size=\"1 2 3\"> · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/lume/lume/6336e365f1c02af6316017bcd6d7f79bd2efe13b/LICENSE",
+  "lab": [
+   {
+    "name": "lume",
+    "version": "0.3.0-alpha.46",
+    "license": "MIT",
+    "sha256": "cfc8ff84d2687950dc6cce9ea01030918bfd94a80fd32fd8a9c73926439d644f"
+   }
+  ]
+ },
+ {
+  "repo": "juliangarnier/anime",
+  "kind": "tool",
+  "platform": "Web",
+  "purpose": "Сценарная анимация и SVG · Anime.js",
+  "package": "animejs",
+  "original": [
+   "https://github.com/juliangarnier/аниме",
+   "http://github.com/juliangarnier/anime"
+  ],
+  "url": "https://github.com/juliangarnier/anime",
+  "license": "MIT",
+  "version": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+  "status": "lab-present",
+  "sha256": "e586c2f17f618b7293bfc2809ea95b4b868bfe7b986a921ceda9790277fcf903",
+  "hashOf": "page",
+  "title": "GitHub - juliangarnier/anime: JavaScript animation engine · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/juliangarnier/anime/271ec6787976305647d63cb4d406a8b3ca4fe447/LICENSE.md",
+  "lab": [
+   {
+    "name": "animejs",
+    "version": "5.1.0",
+    "license": "MIT",
+    "sha256": "31d0ca014510b1923e3e272c5ae751d9129d49508a3cf666a56b4de36f9eaf20"
+   }
+  ]
+ },
+ {
+  "repo": "VoltAgent/awesome-design-md",
+  "kind": "guide",
+  "platform": "Design",
+  "purpose": "Референсы систем DESIGN.md",
+  "package": null,
+  "original": [
+   "github.com/VoltAgent/awesome-design-md"
+  ],
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "license": "MIT",
+  "version": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
+  "status": "source-pack",
+  "sha256": "0c5064d36a98ae80f274cb2f1c4ae0d415d93feee1c02defbfd9be18432c8e3d",
+  "hashOf": "pack",
+  "title": "GitHub - VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. · Git",
+  "licenseUrl": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/990a5dcc995de6690a4af28ad65c2cad0b2eb475/LICENSE",
+  "pack": "packs/VoltAgent_awesome-design-md-990a5dcc995de669.zip",
+  "files": 220
+ },
+ {
+  "repo": "DavidHDev/react-bits",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Фоны, эффекты текста и курсора",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/DavidHDev/react-bits",
+  "license": "MIT + Commons Clause (restricted)",
+  "version": "7b3b7c299dcb84a213443be19245cbdf9df617a4",
+  "status": "reference-only",
+  "title": "GitHub - DavidHDev/react-bits: The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built",
+  "licenseUrl": "https://raw.githubusercontent.com/DavidHDev/react-bits/7b3b7c299dcb84a213443be19245cbdf9df617a4/LICENSE.md"
+ },
+ {
+  "repo": "ibelick/motion-primitives",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Микровзаимодействия и смена состояний",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/ibelick/motion-primitives",
+  "license": "MIT",
+  "version": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+  "status": "source-pack",
+  "sha256": "2cc6135419bff63b788eb801ce0b193bc01742847c99f042d8c777fc27967dcd",
+  "hashOf": "pack",
+  "title": "GitHub - ibelick/motion-primitives: UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/ibelick/motion-primitives/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+  "pack": "packs/ibelick_motion-primitives-120f64f6ca60348e.zip",
+  "files": 171
+ },
+ {
+  "repo": "nolly-studio/cult-ui",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Блоки и интерактивные элементы",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/nolly-studio/cult-ui",
+  "license": "MIT",
+  "version": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+  "status": "source-pack",
+  "sha256": "6c932bf65ee12d57fd693953e569bcec7ad75480f91b9ab9fbbe919ff0089a43",
+  "hashOf": "pack",
+  "title": "GitHub - nolly-studio/cult-ui: Animated components for design engineers. 150+ free shadcn/ui components, built with Tailwind CSS and Motion. MIT licensed. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/nolly-studio/cult-ui/d71b1428b811c2779d46ea41b7ef8c9f9c9991c2/LICENSE.md",
+  "pack": "packs/nolly-studio_cult-ui-d71b1428b811c277.src.zip",
+  "files": 554
+ },
+ {
+  "repo": "imskyleen/animate-ui",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Анимированные примитивы",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/imskyleen/animate-ui",
+  "license": "MIT + Commons Clause (restricted)",
+  "version": "43ac1f4d356eb0c2fd162a45d0b4e735a948a5fb",
+  "status": "reference-only",
+  "title": "GitHub - imskyleen/animate-ui: Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can inst",
+  "licenseUrl": "https://raw.githubusercontent.com/imskyleen/animate-ui/43ac1f4d356eb0c2fd162a45d0b4e735a948a5fb/LICENSE.md"
+ },
+ {
+  "repo": "shadcn-ui/ui",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Адаптируемые формы и панели",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/shadcn-ui/ui",
+  "license": "MIT",
+  "version": "00d00f6a6c64c5854dcfa5be1351d9f00c57383c",
+  "status": "source-pack",
+  "sha256": "b509bad216c92e19a82788a58ba112482b2067259fdf380c0e699413940c8501",
+  "hashOf": "pack",
+  "title": "GitHub - shadcn-ui/ui: Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/shadcn-ui/ui/00d00f6a6c64c5854dcfa5be1351d9f00c57383c/LICENSE.md",
+  "pack": "packs/shadcn-ui_ui-00d00f6a6c64c585.src.zip",
+  "files": 4153
+ },
+ {
+  "repo": "radix-ui/primitives",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Диалоги, меню и вкладки · Radix UI",
+  "package": "@radix-ui/react-dialog,@radix-ui/react-dropdown-menu,@radix-ui/react-popover,@radix-ui/react-tabs",
+  "original": [
+   "http://github.com/radix-ui/primitives"
+  ],
+  "url": "https://github.com/radix-ui/primitives",
+  "license": "MIT",
+  "version": "c86dc05ec93f24ef1a1475d551124abd7335365a",
+  "status": "source-pack",
+  "sha256": "ed9b17942e359e5c7fe38576fbf06ee319feaf0030605fbbf15e69a79bdebce7",
+  "hashOf": "pack",
+  "title": "GitHub - radix-ui/primitives: Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/radix-ui/primitives/c86dc05ec93f24ef1a1475d551124abd7335365a/LICENSE",
+  "lab": [
+   {
+    "name": "@radix-ui/react-dialog",
+    "version": "1.3.8",
+    "license": "MIT",
+    "sha256": "63c7a8855a246810113daf4f8a60257406249886121d74b18ebd9c2998e874c0"
+   },
+   {
+    "name": "@radix-ui/react-dropdown-menu",
+    "version": "2.3.3",
+    "license": "MIT",
+    "sha256": "a0558709f4d70b4e3a58ddf5ac42c037c6f271ca888c7b47ec43a2ce16729d59"
+   },
+   {
+    "name": "@radix-ui/react-popover",
+    "version": "1.5.1",
+    "license": "MIT",
+    "sha256": "58873fcd36bac69d22b7359f131ac1ed9e8274e5540ed3f82f23e8153e640cd6"
+   },
+   {
+    "name": "@radix-ui/react-tabs",
+    "version": "1.2.8",
+    "license": "MIT",
+    "sha256": "e46bc52747b6db8e19f98720f52941c30be85f3ee0306f511f4fc201e9481fbd"
+   }
+  ],
+  "pack": "packs/radix-ui_primitives-c86dc05ec93f24ef.src.zip",
+  "files": 405
+ },
+ {
+  "repo": "mui/base-ui",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Нестилизованные примитивы",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/mui/base-ui",
+  "license": "MIT",
+  "version": "7e9afd1699d1d8f517c10c13982485962ec315e0",
+  "status": "source-pack",
+  "sha256": "d8c31e70cddc06245721ac4584f311720eff5b637ecd32178c1ca3a7e72b889c",
+  "hashOf": "pack",
+  "title": "GitHub - mui/base-ui: Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/mui/base-ui/7e9afd1699d1d8f517c10c13982485962ec315e0/LICENSE",
+  "pack": "packs/mui_base-ui-7e9afd1699d1d8f5.src.zip",
+  "files": 2072
+ },
+ {
+  "repo": "tailwindlabs/headlessui",
+  "kind": "ui",
+  "platform": "React/Vue",
+  "purpose": "Диалоги, списки и меню",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/tailwindlabs/headlessui",
+  "license": "MIT",
+  "version": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+  "status": "source-pack",
+  "sha256": "345ea69e93005e480eec99104939eb2a810a8eaedfc277b77367410abbc02dbc",
+  "hashOf": "pack",
+  "title": "GitHub - tailwindlabs/headlessui: Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/tailwindlabs/headlessui/eea57cf46fd6767ed1059012f7073b88eb159fba/LICENSE",
+  "pack": "packs/tailwindlabs_headlessui-eea57cf46fd6767e.src.zip",
+  "files": 362
+ },
+ {
+  "repo": "vueuse/motion",
+  "kind": "ui",
+  "platform": "Vue",
+  "purpose": "Анимация Vue-компонентов",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/vueuse/motion",
+  "license": "MIT",
+  "version": "c0efec2b20d546752763919def979f194d41a99b",
+  "status": "source-pack",
+  "sha256": "3df7ed0593425f84c2d9c1045fad2d594b7709a257009d78031d13b95052cd93",
+  "hashOf": "pack",
+  "title": "GitHub - vueuse/motion: 🤹 Vue Composables putting your components in motion · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/vueuse/motion/c0efec2b20d546752763919def979f194d41a99b/LICENSE",
+  "pack": "packs/vueuse_motion-c0efec2b20d54675.src.zip",
+  "files": 94
+ },
+ {
+  "repo": "huntabyte/bits-ui",
+  "kind": "ui",
+  "platform": "Svelte",
+  "purpose": "Доступные примитивы",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/huntabyte/bits-ui",
+  "license": "MIT",
+  "version": "43734b66b6f3281e2d7044219b9f37b65a872219",
+  "status": "source-pack",
+  "sha256": "2459c67ab1f2746820b37cd63749c4876b783e453ed7d739b614d16f37ab105c",
+  "hashOf": "pack",
+  "title": "GitHub - huntabyte/bits-ui: The headless components for Svelte. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/huntabyte/bits-ui/43734b66b6f3281e2d7044219b9f37b65a872219/LICENSE",
+  "pack": "packs/huntabyte_bits-ui-43734b66b6f3281e.src.zip",
+  "files": 953
+ },
+ {
+  "repo": "callstack/react-native-paper",
+  "kind": "ui",
+  "platform": "React Native",
+  "purpose": "Мобильные компоненты Material",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/callstack/react-native-paper",
+  "license": "MIT",
+  "version": "746045b62c78971ea450dcc9b2eae3c9c08a309d",
+  "status": "source-pack",
+  "sha256": "409c66c64b3435785d9035de580bdb59da928afa963dfe5758073bd1affc1dec",
+  "hashOf": "pack",
+  "title": "GitHub - callstack/react-native-paper: Material Design for React Native (Android & iOS) · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/callstack/react-native-paper/746045b62c78971ea450dcc9b2eae3c9c08a309d/LICENSE.md",
+  "pack": "packs/callstack_react-native-paper-746045b62c78971e.src.zip",
+  "files": 346
+ },
+ {
+  "repo": "android/compose-samples",
+  "kind": "ui",
+  "platform": "Android",
+  "purpose": "Адаптивные экраны Compose",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/android/compose-samples",
+  "license": "Apache-2.0",
+  "version": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
+  "status": "source-pack",
+  "sha256": "79da9c089f480a13a2f4c85f3ff14fbed94399021ba6cc8f407d47fe4d0a8644",
+  "hashOf": "pack",
+  "title": "GitHub - android/compose-samples: Official Jetpack Compose samples. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/android/compose-samples/924e1b5587f54f1a8b48c39aee0f30c2f503f97d/LICENSE",
+  "pack": "packs/android_compose-samples-924e1b5587f54f1a.src.zip",
+  "files": 366
+ },
+ {
+  "repo": "SwiftUIX/SwiftUIX",
+  "kind": "ui",
+  "platform": "iOS",
+  "purpose": "Компоненты SwiftUI",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/SwiftUIX/SwiftUIX",
+  "license": "MIT",
+  "version": "3a99044b7045fb5907a7df18c7fe323e5656c6ab",
+  "status": "source-pack",
+  "sha256": "79a59fae4d1209b3ad8bba5ddd8019aa7e89f1efd2fb61638e48fce3df4638aa",
+  "hashOf": "pack",
+  "title": "GitHub - SwiftUIX/SwiftUIX: An exhaustive expansion of the standard SwiftUI library. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/SwiftUIX/SwiftUIX/3a99044b7045fb5907a7df18c7fe323e5656c6ab/LICENSE",
+  "pack": "packs/SwiftUIX_SwiftUIX-3a99044b7045fb59.src.zip",
+  "files": 516
+ },
+ {
+  "repo": "flutter/samples",
+  "kind": "ui",
+  "platform": "Flutter",
+  "purpose": "Навигация, формы и layout",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/flutter/samples",
+  "license": "BSD-3-Clause",
+  "version": "6e54d9000b5d39be3e29c4938a248da570579347",
+  "status": "source-pack",
+  "sha256": "2f097c1357e3a0e3307bf729c62d4bacde5ecd4cd872d1aab10b6985f35aa950",
+  "hashOf": "pack",
+  "title": "GitHub - flutter/samples: A collection of Flutter examples and demos · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/flutter/samples/6e54d9000b5d39be3e29c4938a248da570579347/LICENSE",
+  "pack": "packs/flutter_samples-6e54d9000b5d39be.src.zip",
+  "files": 644
+ },
+ {
+  "repo": "microsoft/fluentui-blazor",
+  "kind": "ui",
+  "platform": "Blazor",
+  "purpose": "Плотные интерфейсы Fluent",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/microsoft/fluentui-blazor",
+  "license": "MIT",
+  "version": "feb48a6c4bbeadf5365c28754bcb4dd584f2b3b6",
+  "status": "source-pack",
+  "sha256": "36949be0c34aff86c82137b91add9ffa574432eb1d41e22f4b47e3fc1c200cb7",
+  "hashOf": "pack",
+  "title": "GitHub - microsoft/fluentui-blazor: Microsoft Fluent UI Blazor components library. For use with ASP.NET Core Blazor applications · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/microsoft/fluentui-blazor/feb48a6c4bbeadf5365c28754bcb4dd584f2b3b6/LICENSE.TXT",
+  "pack": "packs/microsoft_fluentui-blazor-feb48a6c4bbeadf5.src.zip",
+  "files": 1561
+ },
+ {
+  "repo": "WinUICommunity/WinUICommunity",
+  "kind": "ui",
+  "platform": "WinUI",
+  "purpose": "Windows-панели и навигация",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/WinUICommunity/WinUICommunity",
+  "license": "MIT",
+  "version": "6f4e9ff9dd3304241e5c747ad6a25ee5c45a9fa5",
+  "status": "source-pack",
+  "sha256": "45e39d9af12e5d95e6b405864574a61ce5083df81c94a5e5319bd02b833bc4f4",
+  "hashOf": "pack",
+  "title": "GitHub - WinUICommunity/WinUICommunity: WinUICommunity is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI 3 app in less than a minute with the built-i",
+  "licenseUrl": "https://raw.githubusercontent.com/WinUICommunity/WinUICommunity/6f4e9ff9dd3304241e5c747ad6a25ee5c45a9fa5/LICENSE",
+  "pack": "packs/WinUICommunity_WinUICommunity-6f4e9ff9dd330424.src.zip",
+  "files": 564
+ },
+ {
+  "repo": "AvaloniaUI/Avalonia.Samples",
+  "kind": "ui",
+  "platform": "Avalonia",
+  "purpose": "Десктоп на .NET",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/AvaloniaUI/Avalonia.Samples",
+  "license": "MIT",
+  "version": "662a89ff168d6167e75c9fb516e036ae970c40f9",
+  "status": "source-pack",
+  "sha256": "3a0ff53bf1a5d1a706aca4b2cdf7d8b4a93acef69062f69f41249265d097c87a",
+  "hashOf": "pack",
+  "title": "GitHub - AvaloniaUI/Avalonia.Samples: Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help getting new users started. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/AvaloniaUI/Avalonia.Samples/662a89ff168d6167e75c9fb516e036ae970c40f9/LICENSE",
+  "pack": "packs/AvaloniaUI_Avalonia.Samples-662a89ff168d6167.src.zip",
+  "files": 364
+ },
+ {
+  "repo": "pmndrs/drei",
+  "kind": "ui",
+  "platform": "Three.js",
+  "purpose": "Сцена, загрузка и камера",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/pmndrs/drei",
+  "license": "MIT",
+  "version": "cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823",
+  "status": "source-pack",
+  "sha256": "7bbc5f6ffabfd8bcc9294ec433c55d5171ab6e5da2dd2fd0d70f141e58c60616",
+  "hashOf": "pack",
+  "title": "GitHub - pmndrs/drei: 🥉 useful helpers for react-three-fiber · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/pmndrs/drei/cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823/LICENSE",
+  "pack": "packs/pmndrs_drei-cde4f6aedb2a8a2c.src.zip",
+  "files": 176
+ },
+ {
+  "repo": "visgl/react-map-gl",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Картография",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/visgl/react-map-gl",
+  "license": "MIT",
+  "version": "d4620d52cc6c06d9137af21afc21a3086a36c130",
+  "status": "source-pack",
+  "sha256": "4e9a7d188e40c06574b1d0cd3bce979dde525790658388d07673156b9ee42680",
+  "hashOf": "pack",
+  "title": "GitHub - visgl/react-map-gl: React friendly API wrapper around MapboxGL JS · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/visgl/react-map-gl/d4620d52cc6c06d9137af21afc21a3086a36c130/LICENSE",
+  "pack": "packs/visgl_react-map-gl-d4620d52cc6c06d9.src.zip",
+  "files": 299
+ },
+ {
+  "repo": "recharts/recharts",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Диаграммы для дашбордов",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/recharts/recharts",
+  "license": "MIT",
+  "version": "eb5ce23adb1ad56cc67651917b32a5749e1a826d",
+  "status": "source-pack",
+  "sha256": "ca5fbfe7ff7006495d00b8d7dcb7a70e90a77ac737f260ca9b7670c21ab85620",
+  "hashOf": "pack",
+  "title": "GitHub - recharts/recharts: Redefined chart library built with React and D3 · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/recharts/recharts/eb5ce23adb1ad56cc67651917b32a5749e1a826d/LICENSE",
+  "pack": "packs/recharts_recharts-eb5ce23adb1ad56c.src.zip",
+  "files": 809
+ },
+ {
+  "repo": "lucide-icons/lucide",
+  "kind": "ui",
+  "platform": "SVG",
+  "purpose": "Набор контурных иконок",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/lucide-icons/lucide",
+  "license": "ISC",
+  "version": "89204a69c8cfa63369fdf300cd89540144ec69be",
+  "status": "source-pack",
+  "sha256": "d84fd0889cf9f999e8a2f694ded4ef61de1b4200a49a0e621ed8448737569028",
+  "hashOf": "pack",
+  "title": "GitHub - lucide-icons/lucide: Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and",
+  "licenseUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/89204a69c8cfa63369fdf300cd89540144ec69be/LICENSE",
+  "pack": "packs/lucide-icons_lucide-89204a69c8cfa633.src.zip",
+  "files": 2215
+ },
+ {
+  "repo": "tailwindlabs/heroicons",
+  "kind": "ui",
+  "platform": "SVG",
+  "purpose": "Заливка и контуры",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/tailwindlabs/heroicons",
+  "license": "MIT",
+  "version": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
+  "status": "source-pack",
+  "sha256": "717e5a2c9dd38c0b9da276e21882e235e7eb561d4b89298d7918b6b8314ac79a",
+  "hashOf": "pack",
+  "title": "GitHub - tailwindlabs/heroicons: A set of free MIT-licensed high-quality SVG icons for UI development. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/tailwindlabs/heroicons/616b7a4dbbf3d011760af8066262cd5c6b3868f3/LICENSE",
+  "pack": "packs/tailwindlabs_heroicons-616b7a4dbbf3d011.src.zip",
+  "files": 1291
+ },
+ {
+  "repo": "tabler/tabler-icons",
+  "kind": "ui",
+  "platform": "SVG",
+  "purpose": "Пиктограммы интерфейса",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/tabler/tabler-icons",
+  "license": "MIT",
+  "version": "5efeb4ef919a7c0b3a1cf99dd90cbbd7f46627e0",
+  "status": "source-pack",
+  "sha256": "f6458b74554420db5423dbfda40d24c1f3662e7cd3f84f4c94fccec6b161652b",
+  "hashOf": "pack",
+  "title": "GitHub - tabler/tabler-icons: A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/5efeb4ef919a7c0b3a1cf99dd90cbbd7f46627e0/LICENSE",
+  "pack": "packs/tabler_tabler-icons-5efeb4ef919a7c0b.src.zip",
+  "files": 7080
+ },
+ {
+  "repo": "TanStack/table",
+  "kind": "ui",
+  "platform": "Web",
+  "purpose": "Сортировка и фильтрация таблиц",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/TanStack/table",
+  "license": "MIT",
+  "version": "fd32d8eaf8140fc2c1eba45fa923d50c171a0cf4",
+  "status": "source-pack",
+  "sha256": "11ecde9c9a10b2954715f54de73b09a22b3c42c3035d3b6d260c2fba313ce953",
+  "hashOf": "pack",
+  "title": "GitHub - TanStack/table: 🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/TanStack/table/fd32d8eaf8140fc2c1eba45fa923d50c171a0cf4/LICENSE",
+  "pack": "packs/TanStack_table-fd32d8eaf8140fc2.src.zip",
+  "files": 3706
+ },
+ {
+  "repo": "floating-ui/floating-ui",
+  "kind": "ui",
+  "platform": "Web",
+  "purpose": "Позиционирование всплывающих элементов",
+  "package": null,
+  "original": [],
+  "url": "https://github.com/floating-ui/floating-ui",
+  "license": "MIT",
+  "version": "267c995f139f2beabf9d38a2e3c5fa2f02ddaddd",
+  "status": "source-pack",
+  "sha256": "16a44423fb78f11618d85a8996cedb4af7e990c3effc65a4c1975a8e7be06ad7",
+  "hashOf": "pack",
+  "title": "GitHub - floating-ui/floating-ui: A JavaScript library to position floating elements and create interactions for them. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/floating-ui/floating-ui/267c995f139f2beabf9d38a2e3c5fa2f02ddaddd/LICENSE",
+  "pack": "packs/floating-ui_floating-ui-267c995f139f2bea.src.zip",
+  "files": 232
+ },
+ {
+  "repo": "",
+  "url": "https://glassapp.dev/liquid-glass",
+  "kind": "site",
+  "purpose": "Liquid Glass, контраст подложки",
+  "platform": "Web",
+  "original": [
+   "https://glassapp.dev/liquid-glass"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "d419c6c98a3d33993b070445e8226841611dfa11216d22d4503750de2566cefa",
+  "hashOf": "page",
+  "title": "Liquid Glass for the web"
+ },
+ {
+  "repo": "",
+  "url": "https://uxdamini-skills.pages.dev",
+  "kind": "site",
+  "purpose": "Анимация, тайминг движения",
+  "platform": "Web",
+  "original": [
+   "http://uxdamini-skills.pages.dev"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "e07ec95ec44edc228f2c71f3888cf134f4dc0e4eacbad14f1b73eb3708e1dc38",
+  "hashOf": "page",
+  "title": "Grid Bento animations and D3 Motion · @UxDamini_"
+ },
+ {
+  "repo": "",
+  "url": "https://www.navbar.gallery/",
+  "kind": "site",
+  "purpose": "Структура навигации",
+  "platform": "Web",
+  "original": [
+   "https://navbar.gallery"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "335df90f37874aab4c27b2154f90a3c2492d1701d8640b233ad8a02e37a3dfce",
+  "hashOf": "page",
+  "title": "Navbar Gallery – Navigation Design Inspiration"
+ },
+ {
+  "repo": "",
+  "url": "https://www.scrolltide.co/",
+  "kind": "site",
+  "purpose": "Прокрутка и 3D, часть платная",
+  "platform": "Web",
+  "original": [
+   "https://scrolltide.co"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "5865da017542bbdfaabedda8a0ff12094e01414ad7a489d23848db9daf354eac",
+  "hashOf": "page",
+  "title": "Scrolltide: animated React components and website templates"
+ },
+ {
+  "repo": "",
+  "url": "https://styles.refero.design",
+  "kind": "site",
+  "purpose": "Анализ визуальных стилей",
+  "platform": "Web",
+  "original": [
+   "https://styles.refero.design"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "6da40ceb2e678d4f1c422adb372ad573eb36fdf7d022e653796e27dc7e95c9d0",
+  "hashOf": "page",
+  "title": "Website Styles & DESIGN.md Library | Refero Styles"
+ },
+ {
+  "repo": "",
+  "url": "https://www.cta.gallery/",
+  "kind": "site",
+  "purpose": "Призыв к действию",
+  "platform": "Web",
+  "original": [
+   "https://cta.gallery"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "41276d89c23c4897ef4b41b8028c94d0b2189aa691410065a0a8212ec18138c2",
+  "hashOf": "page",
+  "title": "CTA.gallery | The Best Call-to-Action Inspiration for Designers"
+ },
+ {
+  "repo": "",
+  "url": "https://www.landingfolio.com/",
+  "kind": "site",
+  "purpose": "Композиции лендингов",
+  "platform": "Web",
+  "original": [
+   "https://landingfolio.com"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "a3da21745cf272c3c8f1b35562e8c48ad1c48159c14dcfd181431d0eb2206d25",
+  "hashOf": "page",
+  "title": "The Best Landing Page Design Inspiration, Templates and More | Landingfolio"
+ },
+ {
+  "repo": "",
+  "url": "https://reactbits.dev",
+  "kind": "site",
+  "purpose": "Эффекты React",
+  "platform": "Web",
+  "original": [
+   "https://reactbits.dev",
+   "http://reactbits.dev"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "d607482216a951f6da0714738ebcf13bed91d9a47dc2d90a2e95ec5fb539356e",
+  "hashOf": "page",
+  "title": "React Bits — Free Animated React Components"
+ },
+ {
+  "repo": "",
+  "url": "https://www.affectui.com/",
+  "kind": "site",
+  "purpose": "Интерфейсы агентов",
+  "platform": "Web",
+  "original": [
+   "https://affectui.com",
+   "http://affectui.com"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "ebfe29a254a19d3f0bf33e037bffbffb947c898dc4b0a52700637fc31ab58b3e",
+  "hashOf": "page",
+  "title": "affectUI · Agent-ready React UI for AI products"
+ },
+ {
+  "repo": "",
+  "url": "https://motion-primitives.com",
+  "kind": "site",
+  "purpose": "Микровзаимодействия",
+  "platform": "Web",
+  "original": [
+   "http://motion-primitives.com"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "95f092f909856db76014bbca882ebcc1cea8d8e884ef86c954959ed52ea7544d",
+  "hashOf": "page",
+  "title": "Motion-Primitives - UI kit to make beautiful, animated interfaces, faster."
+ },
+ {
+  "repo": "",
+  "url": "https://libraries.dev",
+  "kind": "site",
+  "purpose": "Каталог библиотек",
+  "platform": "Web",
+  "original": [
+   "http://Libraries.dev",
+   "http://libraries.dev"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "933aef076253e6f33676b38dd6c49ef22fc5a109b2e47f39d90fd8e8b1764310",
+  "hashOf": "page",
+  "title": "Libraries.dev: Libraries and models for next-gen UI"
+ },
+ {
+  "repo": "",
+  "url": "https://www.cult-ui.com/",
+  "kind": "site",
+  "purpose": "Компоненты и шаблоны",
+  "platform": "Web",
+  "original": [
+   "http://cult-ui.com"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "13427dc16006fe80f15a8e35ff661d82681b7ebe80537b61392bd2622572f973",
+  "hashOf": "page",
+  "title": "Cult UI – Shadcn UI Components, Blocks & Templates"
+ },
+ {
+  "repo": "",
+  "url": "https://animate-ui.com",
+  "kind": "site",
+  "purpose": "Анимированные примитивы",
+  "platform": "Web",
+  "original": [
+   "http://animate-ui.com"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "4a3aa004b0d59a8145465001f712d5ecf8c4e81c858fe031cb02a1daf6933a0f",
+  "hashOf": "page",
+  "title": "Animate UI - Animated primitives for React"
+ },
+ {
+  "repo": "",
+  "url": "https://ui.aceternity.com",
+  "kind": "site",
+  "purpose": "Эффекты и секции Aceternity UI",
+  "platform": "Web",
+  "original": [
+   "http://ui.aceternity.com"
+  ],
+  "license": "review",
+  "version": "web 2026-12-29",
+  "status": "reference-only",
+  "sha256": "6e2a1bbe3419ba5ba1b8a15f397a49e126525b9c519f344ad50fa1d4bf2c593e",
+  "hashOf": "page",
+  "title": "Aceternity UI — React & Tailwind CSS Component Library"
+ },
+ {
+  "repo": "magicuidesign/magicui",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Акцентные эффекты · Magic UI",
+  "package": null,
+  "original": [
+   "http://github.com/magicuidesign/magicui"
+  ],
+  "url": "https://github.com/magicuidesign/magicui",
+  "license": "MIT",
+  "version": "d5042d92418bbddde0cb4e89fa968b1927f10b84",
+  "status": "source-pack",
+  "sha256": "e4f405af45217828a1ce0f4af7dbbd046324ab24166a5ea93b797a5ee45c6b3b",
+  "hashOf": "pack",
+  "title": "GitHub - magicuidesign/magicui: UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/magicuidesign/magicui/d5042d92418bbddde0cb4e89fa968b1927f10b84/LICENSE.md",
+  "pack": "packs/magicuidesign_magicui-d5042d92418bbddd.src.zip",
+  "files": 374
+ },
+ {
+  "repo": "react-dropzone/react-dropzone",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Выбор и перетаскивание файлов · React Dropzone",
+  "package": "react-dropzone",
+  "original": [
+   "http://github.com/react-dropzone/react-dropzone"
+  ],
+  "url": "https://github.com/react-dropzone/react-dropzone",
+  "license": "MIT",
+  "version": "d1d4a6e9df6705475fd60af5dee8a8d0db7addf3",
+  "status": "source-pack",
+  "sha256": "f7126227f83286010ce704526621ff517924d419d5639e834ef3b6882603ecfd",
+  "hashOf": "pack",
+  "title": "GitHub - react-dropzone/react-dropzone: Simple HTML5 drag-drop zone with React.js. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/react-dropzone/react-dropzone/d1d4a6e9df6705475fd60af5dee8a8d0db7addf3/LICENSE",
+  "lab": [
+   {
+    "name": "react-dropzone",
+    "version": "20.2.3",
+    "license": "MIT",
+    "sha256": "329af105f1cb95f6d72f4b848a1ed822f65172b0c86d5cba987f05314d26c0ee"
+   }
+  ],
+  "pack": "packs/react-dropzone_react-dropzone-d1d4a6e9df670547.src.zip",
+  "files": 18
+ },
+ {
+  "repo": "apache/echarts",
+  "kind": "tool",
+  "platform": "Web",
+  "purpose": "Графики и диаграммы · Apache ECharts",
+  "package": "echarts",
+  "original": [
+   "http://github.com/apache/echarts"
+  ],
+  "url": "https://github.com/apache/echarts",
+  "license": "Apache-2.0",
+  "version": "bd490448c3859f90ed204e5894f25f804c643b79",
+  "status": "lab-present",
+  "sha256": "4dd8aa65a432228e3b7c1bdf53d576aad0b123497bfbe8f79c027d08830502f4",
+  "hashOf": "page",
+  "title": "GitHub - apache/echarts: Apache ECharts is a powerful, interactive charting and data visualization library for browser · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/apache/echarts/bd490448c3859f90ed204e5894f25f804c643b79/LICENSE",
+  "lab": [
+   {
+    "name": "echarts",
+    "version": "6.1.0",
+    "license": "Apache-2.0",
+    "sha256": "3b5f84e135d641960271dd2d7d63b5486896a471fee8e0e841f822fa3846bb28"
+   }
+  ]
+ },
+ {
+  "repo": "dip/cmdk",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Палитра команд · cmdk",
+  "package": "cmdk",
+  "original": [
+   "http://github.com/pacocoursey/cmdk"
+  ],
+  "url": "https://github.com/dip/cmdk",
+  "license": "MIT",
+  "version": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+  "status": "source-pack",
+  "sha256": "a41670bbaab1fc6701d5cbfb96aada9cb5430a445662aca0ed9ed4ec7d7fc3ea",
+  "hashOf": "pack",
+  "title": "GitHub - dip/cmdk: Fast, unstyled command menu React component. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/dip/cmdk/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md",
+  "lab": [
+   {
+    "name": "cmdk",
+    "version": "1.1.1",
+    "license": "MIT",
+    "sha256": "00bb6d53974c8b1e4ae42c04fef75b07a94a69fae2fdb1095dd92a834cd6db71"
+   }
+  ],
+  "pack": "packs/dip_cmdk-dd2250ed608443e8.src.zip",
+  "files": 28
+ },
+ {
+  "repo": "JoseRFelix/react-toggle-dark-mode",
+  "kind": "ui",
+  "platform": "React",
+  "purpose": "Светлая и тёмная темы · React Toggle Dark Mode",
+  "package": "react-toggle-dark-mode,@swc/helpers",
+  "original": [
+   "http://github.com/JoseRFelix/react-toggle-dark-mode"
+  ],
+  "url": "https://github.com/JoseRFelix/react-toggle-dark-mode",
+  "license": "MIT",
+  "version": "a3cc623a837a7f3eefbc14af7aec1b5d68d7df9a",
+  "status": "source-pack",
+  "sha256": "7ca09f038f216921f53121cca755609fb3789e16e26b82b9ee1cc9de6982174f",
+  "hashOf": "pack",
+  "title": "GitHub - JoseRFelix/react-toggle-dark-mode: 🌃 A sleek dark mode toggle button for React. · GitHub",
+  "licenseUrl": "https://raw.githubusercontent.com/JoseRFelix/react-toggle-dark-mode/a3cc623a837a7f3eefbc14af7aec1b5d68d7df9a/LICENSE",
+  "lab": [
+   {
+    "name": "react-toggle-dark-mode",
+    "version": "2.0.0",
+    "license": "MIT",
+    "sha256": "a97ffc81513a877a01bb1ff02da3753b96503d033618cfba9a26c8f5d5c04293"
+   },
+   {
+    "name": "@swc/helpers",
+    "version": "0.5.24",
+    "license": "Apache-2.0",
+    "sha256": "2eaa3bbea6dba1c36531eb28fc50b34f35e9146121fa8f04b7bb5f1ae530ee3f"
+   }
+  ],
+  "pack": "packs/JoseRFelix_react-toggle-dark-mode-a3cc623a837a7f3e.src.zip",
+  "files": 7
+ }
+]

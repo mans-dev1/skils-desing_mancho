@@ -1,7 +1,4 @@
 * text=auto eol=lf
-*.png binary
+*.zip binary
 *.jpg binary
-*.webp binary
-st-mancho/components/liquid-glass/** -text
-st-mancho/references/glass/components.md -text
-st-mancho/references/glass/layout.md -text
+studio/library/liquid-glass/** -text

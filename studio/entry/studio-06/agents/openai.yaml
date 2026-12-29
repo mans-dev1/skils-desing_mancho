@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 06 Проверить проект
+  short_description: Аудит UX, сайта, API или игры без изменения проекта
+  default_prompt: $studio-06
+policy:
+  allow_implicit_invocation: false

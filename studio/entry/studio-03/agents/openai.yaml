@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 03 Исправить ошибки
+  short_description: Исправить сбой сайта, API или игры и повторить тест
+  default_prompt: $studio-03
+policy:
+  allow_implicit_invocation: false

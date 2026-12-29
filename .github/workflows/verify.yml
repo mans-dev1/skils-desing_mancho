@@ -3,63 +3,65 @@ on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  install:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest, macos-26-intel]
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 8
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
-          python-version: "3.12"
-      - name: Install into disposable profiles
-        shell: bash
+          python-version: "3.13"
+      - name: Install with Windows PowerShell 5.1
+        shell: powershell
         run: |
-          if [[ "$RUNNER_OS" == "Windows" ]]; then py=python; else py=python3; fi
-          "$py" -B scripts/test.py
-          "$py" -B st-mancho/versions/tests.py
-      - name: Reproduce the Windows quick start on the runner
-        if: runner.os == 'Windows' && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'mans-dev1/skils-desing_mancho'
+          .\install.ps1 -Source "$PWD\studio"
+          $n = 0
+          foreach ($d in '.claude\skills', '.agents\skills', '.gemini\config\skills') { $n += @(Get-ChildItem "$HOME\$d\studio*\SKILL.md").Count }
+          if ($n -ne 30) { throw "Expected 30 commands, found $n" }
+          if (Select-String -Path "$env:LOCALAPPDATA\Studio\entry\*\SKILL.md", "$env:LOCALAPPDATA\Studio\*.md" -SimpleMatch '{{STUDIO}}') { throw 'Install path was not written' }
+      - name: Update keeps preferences and saved versions
+        shell: powershell
+        run: |
+          $s = "$env:LOCALAPPDATA\Studio"
+          python -B "$s\studio.py" remember "Prefer compact tables" --key density
+          New-Item -ItemType Directory -Force "$s\versions\vault" | Out-Null
+          Set-Content "$s\versions\vault\probe.txt" ok
+          .\install.ps1 -Source "$PWD\studio"
+          if (-not (Test-Path "$s\versions\vault\probe.txt")) { throw 'Saved versions were lost' }
+          if ("$(python -B "$s\studio.py" rules)" -notmatch 'compact tables') { throw 'Preferences were lost' }
+          Remove-Item "$s\versions\vault\probe.txt"
+      - name: Foreign skill is never replaced
+        shell: powershell
+        run: |
+          $s = "$env:LOCALAPPDATA\Studio"
+          powershell -ExecutionPolicy Bypass -File "$s\install.ps1" -Remove
+          if (Test-Path "$HOME\.claude\skills\studio") { throw 'Link was not removed' }
+          New-Item -ItemType Directory "$HOME\.claude\skills\studio" | Out-Null
+          Set-Content "$HOME\.claude\skills\studio\SKILL.md" mine
+          $stopped = $false
+          try { .\install.ps1 -Source "$PWD\studio" } catch { $stopped = $true }
+          if (-not $stopped -or (Get-Content "$HOME\.claude\skills\studio\SKILL.md") -ne 'mine') { throw 'A foreign skill was touched' }
+          Remove-Item -Recurse "$HOME\.claude\skills\studio"
+          .\install.ps1 -Source "$PWD\studio"
+      - name: Test the installed copy
         shell: pwsh
         run: |
-          $p = if (Test-Path 'D:\') { 'D:\desing-mancho' } else { "$HOME\desing-mancho" }; git clone https://github.com/mans-dev1/skils-desing_mancho.git "$p"; if ($LASTEXITCODE -eq 0) { python -B "$p\install.py" }
-          if ($LASTEXITCODE -ne 0) { throw 'Quick start failed' }
-          python -B "$p\install.py" check
-          if ($LASTEXITCODE -ne 0) { throw 'Link check failed' }
-          python -B "$p\install.py" remove
-      - name: Reproduce the shell quick start on macOS and Linux
-        if: runner.os != 'Windows' && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'mans-dev1/skils-desing_mancho'
-        shell: bash
+          cd "$env:LOCALAPPDATA\Studio"
+          npm ci --ignore-scripts --prefix lab
+          if ($LASTEXITCODE) { throw 'npm ci failed' }
+          python -B checks/run.py
+          if ($LASTEXITCODE) { throw 'Checks failed' }
+      - name: Open every effect in Chrome
+        shell: pwsh
         run: |
-          git clone https://github.com/mans-dev1/skils-desing_mancho.git "$HOME/desing-mancho" && python3 -B "$HOME/desing-mancho/install.py"
-          python3 -B "$HOME/desing-mancho/install.py" check
-          test -L "$HOME/.agents/skills/st-mancho"
-          test -L "$HOME/.claude/skills/st-mancho"
-          python3 -B "$HOME/.agents/skills/st-mancho/studio.py" route '$st-mancho санҷ [14] [44]'
-          python3 -B "$HOME/.claude/skills/st-mancho/studio.py" route '/st-mancho улучшить [26] [44]'
-          python3 -B "$HOME/desing-mancho/install.py" remove
-  examples:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
-        with:
-          persist-credentials: false
-      - run: npm ci --ignore-scripts
-      - run: npm run check
-      - run: npx --no-install playwright install chromium
-      - name: Exercise shipped offline pages
-        run: npm test
-      - name: Check clean rebuild
-        run: npm run build && npm test
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        if: always()
-        with:
-          name: examples
-          path: test-results/*.png
-          retention-days: 3
+          cd "$env:LOCALAPPDATA\Studio"
+          node library/gallery/check.mjs library/gallery/index.html "$env:RUNNER_TEMP\shots"
+      - name: One-line install from GitHub
+        if: github.event_name == 'push' && github.repository == 'mans-dev1/skils-desing_mancho'
+        shell: powershell
+        run: |
+          & ([scriptblock]::Create((irm "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:GITHUB_SHA/install.ps1"))) -Ref $env:GITHUB_SHA
+          python -B "$env:LOCALAPPDATA\Studio\library\catalog.py" verify
+          if ($LASTEXITCODE) { throw 'Installed copy is damaged' }

@@ -1,0 +1,234 @@
+[
+  {
+    "id": 36,
+    "key": "magicui",
+    "name": "Magic UI",
+    "title": "Акцентные эффекты",
+    "repo": "magicuidesign/magicui",
+    "supplied": "http://github.com/magicuidesign/magicui",
+    "platform": "React",
+    "kind": "ui",
+    "packages": [],
+    "aliases": [
+      "magic ui",
+      "magicui",
+      "border beam",
+      "shimmer button",
+      "number ticker",
+      "shine border",
+      "мерцание кнопки",
+      "блик на кнопке",
+      "анимированная рамка"
+    ],
+    "when": "Use when an opening screen, main action, card, number or change of state needs a memorable effect. Start with the effects catalog, which holds the strongest Magic UI entries ready for export.",
+    "work": "Run effects.py pick with the place and surface, choose by the when line and export with get. Search the wider registry only when no candidate fits, then extract the component, its license, tokens, keyframes and helpers. Replace demo text, colors and sizes. Keep the element usable without its decorative layer and hide decoration from assistive technology.",
+    "check": "Compare the same action with effects on, off and reduced. Verify visible focus, no obstruction of clicks, no text displacement or idle work offscreen.",
+    "caution": "Use reviewed registry source, never an unrelated package published under a similar name. The offline fixture is checks/magic.py."
+  },
+  {
+    "id": 37,
+    "key": "radix",
+    "name": "Radix UI",
+    "title": "Диалоги, меню и вкладки",
+    "repo": "radix-ui/primitives",
+    "supplied": "http://github.com/radix-ui/primitives",
+    "platform": "React",
+    "kind": "ui",
+    "packages": [
+      "@radix-ui/react-dialog",
+      "@radix-ui/react-dropdown-menu",
+      "@radix-ui/react-popover",
+      "@radix-ui/react-tabs"
+    ],
+    "aliases": [
+      "radix ui",
+      "radix",
+      "dialog",
+      "dropdown menu",
+      "popover",
+      "tabs",
+      "диалог",
+      "диалоги",
+      "модальное окно",
+      "модалка",
+      "выпадающее меню",
+      "вкладки"
+    ],
+    "when": "Use the project’s accessible primitives first. For custom React controls needing keyboard behavior, choose Dialog for a modal task, Popover for a light contextual panel, DropdownMenu for actions, Tabs for peer views.",
+    "work": "Import only the selected primitive. Give the trigger and panel accessible names. Pass refs and event props through composed children. Preserve focus order, state attributes, portal theme and viewport collision handling. Use controlled state for asynchronous close.",
+    "check": "Test opening with Enter or Space, arrow navigation, Escape, close and focus return. Check modal containment versus nonmodal access, nested overlays, outside interaction, zoom and narrow viewports."
+  },
+  {
+    "id": 38,
+    "key": "motion",
+    "name": "Motion",
+    "title": "Переходы и жесты",
+    "repo": "motiondivision/motion",
+    "supplied": "http://github.com/motiondivision/motion",
+    "platform": "Web / React",
+    "kind": "tool",
+    "packages": [
+      "motion"
+    ],
+    "aliases": [
+      "motion",
+      "motion/react",
+      "framer motion",
+      "layout transition",
+      "page transition",
+      "spring transition",
+      "swipe",
+      "переходы",
+      "жесты",
+      "пружинная анимация",
+      "свайп"
+    ],
+    "when": "Choose Motion for entry, exit, layout or gesture transitions driven by state. The effects catalog already holds finished ones such as sliding-tabs, morphing-dialog and transition-panel. Use the installed major version.",
+    "work": "Choose motion/react for React or motion for DOM animation. Keep stable item keys and use one owner per animated property. Keep drag separate from scrolling, support keyboard actions, cancel stale exits and release listeners. Respect the platform’s reduced motion setting.",
+    "check": "Reverse direction during playback. Test rapid navigation, unmount and focus continuity. Measure frame intervals and input latency under realistic load. With motion reduced, the final state must remain clear."
+  },
+  {
+    "id": 39,
+    "key": "dropzone",
+    "name": "React Dropzone",
+    "title": "Выбор и перетаскивание файлов",
+    "repo": "react-dropzone/react-dropzone",
+    "supplied": "http://github.com/react-dropzone/react-dropzone",
+    "platform": "React",
+    "kind": "ui",
+    "packages": [
+      "react-dropzone"
+    ],
+    "aliases": [
+      "react-dropzone",
+      "dropzone",
+      "drag and drop files",
+      "file upload",
+      "file picker",
+      "загрузка файлов",
+      "загрузить файл",
+      "перетащить файл",
+      "перетаскивание файлов",
+      "выбор файлов"
+    ],
+    "when": "Use for local file selection and drop handling in React. Keep a conventional file picker and a named control usable by touch and keyboard.",
+    "work": "Use getRootProps and getInputProps, specify accepted MIME types and extensions, count and byte limits. Render per-file rejection reasons. Distinguish selection from upload. Send files only to an authorized endpoint after user intent. Validate again on the server, cancel stale requests and release object URLs.",
+    "check": "Try valid, invalid, oversized and mixed files, a canceled picker, duplicate selection, retry and keyboard use. Check that rejected items never reach transport. Verify server outcomes separately if an upload exists."
+  },
+  {
+    "id": 40,
+    "key": "echarts",
+    "name": "Apache ECharts",
+    "title": "Графики и диаграммы",
+    "repo": "apache/echarts",
+    "supplied": "http://github.com/apache/echarts",
+    "platform": "Web",
+    "kind": "tool",
+    "packages": [
+      "echarts"
+    ],
+    "aliases": [
+      "echarts",
+      "apache echarts",
+      "line chart",
+      "bar chart",
+      "time series",
+      "interactive chart",
+      "график",
+      "графики",
+      "диаграмма",
+      "график продаж",
+      "визуализация данных"
+    ],
+    "when": "Use for standard interactive charts, axes, large series and coordinated filters. Prefer a table for exact lookup and a custom renderer for bespoke marks.",
+    "work": "Import echarts/core with only the chart, components and renderer used. Specify units, timezone, nulls and stable series IDs. Initialize in a measured container, update the instance, observe resize, disconnect and dispose on removal. Provide a concise summary and accessible data table. Keep user strings out of HTML tooltips.",
+    "check": "Compare plotted values and totals to a known fixture with zeros, gaps and extreme values. Test empty input, filtering, resize, narrow labels, reduced motion, non-color cues and repeated mount/unmount."
+  },
+  {
+    "id": 41,
+    "key": "anime",
+    "name": "Anime.js",
+    "title": "Сценарная анимация и SVG",
+    "repo": "juliangarnier/anime",
+    "supplied": "http://github.com/juliangarnier/anime",
+    "platform": "Web",
+    "kind": "tool",
+    "packages": [
+      "animejs"
+    ],
+    "aliases": [
+      "anime.js",
+      "animejs",
+      "svg timeline",
+      "svg animation",
+      "stagger animation",
+      "анимация svg",
+      "сценарная анимация",
+      "покадровая анимация"
+    ],
+    "when": "Choose for authored timing, offset sequences, SVG and synchronized object animation. Keep state transitions with the existing UI animator.",
+    "work": "Check exports of the installed major before choosing timeline and animation methods. Scope targets to the current component. Use one timeline clock with explicit offsets and a deterministic end state. Stop or revert on disposal. Never let two engines write the same property.",
+    "check": "Pause, seek, reverse or replay where supported. Test interruption at a midpoint, navigation away, no residual work after disposal and equivalent final information without animation."
+  },
+  {
+    "id": 42,
+    "key": "cmdk",
+    "name": "cmdk",
+    "title": "Палитра команд",
+    "repo": "dip/cmdk",
+    "supplied": "http://github.com/pacocoursey/cmdk",
+    "platform": "React",
+    "kind": "ui",
+    "packages": [
+      "cmdk"
+    ],
+    "aliases": [
+      "cmdk",
+      "command palette",
+      "command menu",
+      "ctrl+k",
+      "cmd+k",
+      "палитра команд",
+      "панель команд",
+      "поиск команд",
+      "командное меню"
+    ],
+    "when": "Use for a searchable set of actions or destinations with repeated keyboard use. Keep normal navigation visible.",
+    "work": "Provide a visible trigger, localized search label and hint. Use a single dialog owner. Bind Ctrl/Cmd+K without hijacking composition or text editing. Supply stable command IDs, localized search terms, permission-aware filtering and an empty state. Require separate confirmation for destructive actions.",
+    "check": "Check pointer opening, Cyrillic search, no matches, arrow movement, Enter once, Escape, restored focus and shortcut cleanup. In remote search discard late results.",
+    "caution": "The supplied pacocoursey/cmdk URL redirects to dip/cmdk. Use the canonical source once."
+  },
+  {
+    "id": 43,
+    "key": "theme",
+    "name": "React Toggle Dark Mode",
+    "title": "Светлая и тёмная темы",
+    "repo": "JoseRFelix/react-toggle-dark-mode",
+    "supplied": "http://github.com/JoseRFelix/react-toggle-dark-mode",
+    "platform": "React",
+    "kind": "ui",
+    "packages": [
+      "react-toggle-dark-mode"
+    ],
+    "aliases": [
+      "react-toggle-dark-mode",
+      "theme switch",
+      "dark mode",
+      "theme toggle",
+      "dark theme",
+      "тёмная тема",
+      "темная тема",
+      "переключение темы",
+      "переключатель темы",
+      "тёмный режим",
+      "темный режим"
+    ],
+    "when": "Use for a visible theme control. Take theme-reveal from the effects catalog for the change itself and use this switch only when the project already depends on it. Reuse the existing theme provider and semantic color tokens.",
+    "work": "Resolve a saved explicit preference first and otherwise follow the system. Apply the resolved mode before first paint where supported and keep hydration consistent. Use an accessible name, keyboard control and a static icon under reduced motion. Include charts and portals. Handle storage failures gracefully.",
+    "check": "Test both system defaults, manual override, reload, return to system, live preference changes, disabled storage, visible focus, contrast and absence of a flash or hydration warning.",
+    "caution": "The 2.0.0 distribution in this lab imports undeclared @swc/helpers and omits dist/index.d.ts. Check imports and types against the actual installed release. Studio pins @swc/helpers 0.5.24 and provides a scoped fallback in lab/proof/react-toggle-dark-mode.d.ts. Remove the fallback when the upstream declarations work.",
+    "support": [
+      "@swc/helpers"
+    ]
+  }
+]

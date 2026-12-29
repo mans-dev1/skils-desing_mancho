@@ -1,0 +1,906 @@
+[
+ {
+  "id": "flow-field",
+  "title": "Живой цветовой фон (WebGL)",
+  "repo": "studio/own",
+  "path": "flow-field.js",
+  "stack": "any",
+  "place": [
+   "background",
+   "hero"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "medium",
+  "look": "Slow fluid folds of four brand colors with film grain, bending around the pointer.",
+  "when": "One atmospheric surface: opening, closing scene, album or product mood.",
+  "instead_of": "Static CSS gradient or blurred blobs",
+  "usage": "flowField(host, { colors: ['#0c1512', '#1d5a49', '#d9a441', '#f3ead7'], speed: 0.05 })",
+  "adapt": "Take the four colors from product material or photography. Keep text on the calm side and check contrast on the brightest frame."
+ },
+ {
+  "id": "scroll-scene",
+  "title": "Сцена с закреплением и параллаксом",
+  "repo": "studio/own",
+  "path": "scroll-scene.js",
+  "stack": "any",
+  "place": [
+   "scroll",
+   "hero",
+   "media"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "The viewport holds still while layers pass at different depths and captions change with progress.",
+  "when": "Explain construction, a route, a before and after or a story in three to five beats.",
+  "instead_of": "Sections that fade up one after another",
+  "usage": "scrollScene(section, { screens: 3, onProgress })",
+  "adapt": "Give every step one fact. Use 2 to 4 screens. Drive a video, SVG path or 3D camera from onProgress."
+ },
+ {
+  "id": "line-reveal",
+  "title": "Строки поднимаются из-под маски",
+  "repo": "studio/own",
+  "path": "line-reveal.js",
+  "stack": "any",
+  "place": [
+   "text",
+   "hero"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Real typeset lines rise out of their baseline with a small rotation and settle as one wave.",
+  "when": "The main headline or a chapter title, once per screen.",
+  "instead_of": "Fade-up headline",
+  "usage": "lineReveal(heading, { step: 110 })",
+  "adapt": "Set the final font and measure first. Use on large type only."
+ },
+ {
+  "id": "card-stack",
+  "title": "Панели складываются в стопку",
+  "repo": "studio/own",
+  "path": "card-stack.js",
+  "stack": "any",
+  "place": [
+   "scroll",
+   "card"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Large panels pin and pile up. Each covered panel sinks back and dims.",
+  "when": "Three to five features, projects or steps that deserve a full panel each.",
+  "instead_of": "Three equal feature cards in a row",
+  "usage": "cardStack(root, { top: 96, peek: 14 })",
+  "adapt": "Give each panel a different composition and real content. Panels must fit the viewport on phones."
+ },
+ {
+  "id": "shared-morph",
+  "title": "Карточка вырастает в детали",
+  "repo": "studio/own",
+  "path": "shared-morph.js",
+  "stack": "any",
+  "place": [
+   "transition",
+   "media",
+   "card",
+   "list"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "The clicked object itself grows into the detail view and returns to its place.",
+  "when": "List to detail, gallery to photo, row to record.",
+  "instead_of": "Instant page swap or a centered modal",
+  "usage": "await sharedMorph({ from: card, update: showDetail, to: () => detailImage })",
+  "adapt": "Morph one object. Restore focus and scroll on return."
+ },
+ {
+  "id": "water-image",
+  "title": "Вода на фотографии (WebGL)",
+  "repo": "studio/own",
+  "path": "water-image.js",
+  "stack": "any",
+  "place": [
+   "media",
+   "hero"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "medium",
+  "look": "The pointer leaves refracting rings on the photograph like a finger on water.",
+  "when": "One lead photograph where touch fits the subject: water, glass, food, cosmetics, travel.",
+  "instead_of": "Image zoom on hover",
+  "usage": "waterImage(img, { strength: 0.03 })",
+  "adapt": "One image per page. The image must be same-origin or CORS-enabled."
+ },
+ {
+  "id": "reveal-lens",
+  "title": "Линза показывает второй слой",
+  "repo": "studio/own",
+  "path": "reveal-lens.js",
+  "stack": "any",
+  "place": [
+   "media",
+   "hero"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "A soft lens under the pointer exposes the inside of the object: sketch, wiring, x-ray, earlier state.",
+  "when": "Show what is inside or underneath one object.",
+  "instead_of": "Two images side by side",
+  "usage": "const lens = revealLens(root); button.onclick = () => lens.open(true)",
+  "adapt": "Both layers need identical framing. Bind open() to a visible button for keyboard and touch."
+ },
+ {
+  "id": "dither",
+  "title": "Растровый свет, 17 узоров (WebGL2)",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/dither.tsx",
+  "stack": "react",
+  "place": [
+   "background",
+   "hero",
+   "media"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "medium",
+  "look": "Glowing horizon, planets, waves or a photograph drawn with ordered square dots that brighten under the pointer.",
+  "when": "A technical, print or night mood. Also turns a photo or video into halftone.",
+  "instead_of": "Glow blobs and mesh gradients",
+  "usage": "<Dither pattern=\"horizon\" colors={[\"#17352c\", \"#3f8f73\", \"#f0e6c8\"]} className=\"-z-10\" />",
+  "adapt": "Choose a pattern that means something for the product. Pass brand colors. Try src for a real photograph."
+ },
+ {
+  "id": "retro-grid",
+  "title": "Уходящая в горизонт сетка",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/retro-grid.tsx",
+  "stack": "react",
+  "place": [
+   "background"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "A ruled floor runs to the horizon beneath the content.",
+  "when": "Games, music, events and hardware with a stage-like opening.",
+  "instead_of": "Flat dotted background",
+  "usage": "<RetroGrid angle={65} cellSize={60} />",
+  "adapt": "Tie the vanishing point to the headline or the object. Fade the far edge into the page color."
+ },
+ {
+  "id": "flickering-grid",
+  "title": "Мерцающая матрица",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/flickering-grid.tsx",
+  "stack": "react",
+  "place": [
+   "background",
+   "data"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "Small squares breathe at random like activity on a board.",
+  "when": "Live systems, uptime, data and AI processing. Mask it to a shape or word.",
+  "instead_of": "Animated gradient background",
+  "usage": "<FlickeringGrid squareSize={4} gridGap={6} color=\"#2f6f5b\" maxOpacity={0.35} flickerChance={0.1} />",
+  "adapt": "Mask to a logo, map or number so it carries meaning.",
+  "guard": "Has no reduced-motion branch. Render the final state when prefers-reduced-motion is set."
+ },
+ {
+  "id": "floating-particles",
+  "title": "Объёмная пыль в воздухе",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/floating-3d-particles.tsx",
+  "stack": "react",
+  "place": [
+   "background"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Fine dust turns slowly in depth with perspective.",
+  "when": "Space, material, perfume, night scenes. Pair with one lit object.",
+  "instead_of": "Confetti dots or stars background",
+  "usage": "<Floating3DParticles quantity={120} color=\"#e9dcc0\" size={2} />",
+  "adapt": "Keep under 200 points and low contrast."
+ },
+ {
+  "id": "noise-texture",
+  "title": "Зерно и бумага",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/noise-texture.tsx",
+  "stack": "react",
+  "place": [
+   "background",
+   "card"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Fine film or paper grain over a flat color.",
+  "when": "Print, craft, food, editorial surfaces.",
+  "instead_of": "Flat plastic-looking color block",
+  "usage": "<NoiseTexture className=\"absolute inset-0 opacity-30\" />",
+  "adapt": "One grain for the whole product. Keep it off small text."
+ },
+ {
+  "id": "warp-tunnel",
+  "title": "Туннель с пролетающими лучами",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/warp-background.tsx",
+  "stack": "react",
+  "place": [
+   "background"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "medium",
+  "look": "Colored beams race along the walls of a perspective box around the content.",
+  "when": "Speed, delivery, games, launch moment.",
+  "instead_of": "Glowing border around a block",
+  "usage": "<WarpBackground beamsPerSide={3} gridColor=\"var(--border)\">{children}</WarpBackground>",
+  "adapt": "Beams use random hues in source. Replace with two brand colors.",
+  "guard": "Has no reduced-motion branch. Render the final state when prefers-reduced-motion is set."
+ },
+ {
+  "id": "text-scramble",
+  "title": "Текст расшифровывается",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/text-scramble.tsx",
+  "stack": "react",
+  "place": [
+   "text",
+   "data"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "Letters cycle through symbols and lock into the real word.",
+  "when": "Codes, terminals, security, status change of a short label.",
+  "instead_of": "Typewriter with blinking cursor",
+  "usage": "<TextScramble duration={0.9} speed={0.03}>Departure 14:20</TextScramble>",
+  "adapt": "One short string. Give the final text to assistive tech with aria-label.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "text-morph",
+  "title": "Буквы переезжают в новое слово",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/text-morph.tsx",
+  "stack": "react",
+  "place": [
+   "button",
+   "text"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "Shared letters slide to their new place when the label changes.",
+  "when": "Button state: Save, Saving, Saved. Toggles and tabs.",
+  "instead_of": "Label swap with a spinner",
+  "usage": "<TextMorph>{saved ? \"Saved\" : \"Save\"}</TextMorph>",
+  "adapt": "Reserve the width of the longest label.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "morphing-text",
+  "title": "Слова перетекают друг в друга",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/morphing-text.tsx",
+  "stack": "react",
+  "place": [
+   "text",
+   "hero"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "medium",
+  "look": "One word melts into the next like ink.",
+  "when": "Three to five nouns that define the offer.",
+  "instead_of": "Word carousel that slides up",
+  "usage": "<MorphingText texts={[\"Bread\", \"Coffee\", \"Morning\"]} />",
+  "adapt": "Short words of similar length. Provide the full list as text.",
+  "guard": "Has no reduced-motion branch. Render the final state when prefers-reduced-motion is set."
+ },
+ {
+  "id": "text-3d-flip",
+  "title": "Буквы переворачиваются в объёме",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/text-3d-flip.tsx",
+  "stack": "react",
+  "place": [
+   "text",
+   "navigation",
+   "button"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Each letter turns like a split-flap tile on hover.",
+  "when": "Large links, menu items, project names.",
+  "instead_of": "Underline or color change on hover",
+  "usage": "<Text3DFlip>Projects</Text3DFlip>",
+  "adapt": "Large links only. Keep the underline for keyboard focus.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "kinetic-text",
+  "title": "Толщина букв реагирует на курсор",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/kinetic-text.tsx",
+  "stack": "react",
+  "place": [
+   "text",
+   "hero"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Letters swell in weight around the pointer.",
+  "when": "A giant wordmark or a single title set in a variable font.",
+  "instead_of": "Gradient headline",
+  "usage": "<KineticText text=\"Navruz\" className=\"text-[18vw]\" />",
+  "adapt": "Needs a variable font with a weight axis loaded."
+ },
+ {
+  "id": "scroll-words",
+  "title": "Абзац проявляется при прокрутке",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/text-reveal.tsx",
+  "stack": "react",
+  "place": [
+   "scroll",
+   "text"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "A pinned statement fills with ink word by word as the reader scrolls.",
+  "when": "One manifesto sentence between two sections.",
+  "instead_of": "Big centered quote",
+  "usage": "<TextReveal>We mill the flour ourselves every night.</TextReveal>",
+  "adapt": "One statement under 25 words. The section is two screens tall.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "text-wave",
+  "title": "Волна света по тексту",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/text-shimmer-wave.tsx",
+  "stack": "react",
+  "place": [
+   "loading",
+   "text"
+  ],
+  "surface": [
+   "work"
+  ],
+  "weight": "light",
+  "look": "Letters lift one after another in depth while work is running.",
+  "when": "AI answer, search or upload that takes seconds.",
+  "instead_of": "Spinner with Loading…",
+  "usage": "<TextShimmerWave duration={1.2}>Checking 214 invoices</TextShimmerWave>",
+  "adapt": "Say what is being done. Announce changes with aria-live.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "image-comparison",
+  "title": "Сравнение до и после",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/image-comparison.tsx",
+  "stack": "react",
+  "place": [
+   "media"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "A springy handle wipes between two states of the same picture.",
+  "when": "Repair, retouching, planning, seasons, dose of a filter.",
+  "instead_of": "Two images side by side",
+  "usage": "<ImageComparison enableHover><ImageComparisonImage position=\"left\" …/>…</ImageComparison>",
+  "adapt": "Identical framing. Add an input range for keyboard control.",
+  "guard": "Pointer only. Add a labelled range input for keyboard users."
+ },
+ {
+  "id": "pixel-image",
+  "title": "Фото собирается из блоков",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/pixel-image.tsx",
+  "stack": "react",
+  "place": [
+   "media"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "The photograph arrives in tiles, first gray and then in color.",
+  "when": "Portfolio, archive, games, photography.",
+  "instead_of": "Image fading in",
+  "usage": "<PixelImage src=\"/photo.jpg\" grid=\"6x4\" />",
+  "adapt": "Fixed aspect ratio, visible alt text on the wrapper.",
+  "guard": "Has no reduced-motion branch. Render the final state when prefers-reduced-motion is set."
+ },
+ {
+  "id": "lens",
+  "title": "Лупа по изображению",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/lens.tsx",
+  "stack": "react",
+  "place": [
+   "media"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "A round magnifier follows the pointer over the picture.",
+  "when": "Fabric, jewelry, maps, documents, art.",
+  "instead_of": "Lightbox modal",
+  "usage": "<Lens zoomFactor={2.2} lensSize={180}><img …/></Lens>",
+  "adapt": "Use a source image at least twice the shown size.",
+  "guard": "Has no reduced-motion branch. Render the final state when prefers-reduced-motion is set."
+ },
+ {
+  "id": "cutout-card",
+  "title": "Карточка с фигурными вырезами",
+  "repo": "nolly-studio/cult-ui",
+  "path": "apps/www/registry/default/ui/cutout-card.tsx",
+  "stack": "react",
+  "place": [
+   "card",
+   "media"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Labels and actions sit in notches cut out of the photograph with inverted corners.",
+  "when": "Travel, property, menu or project cards with a strong image.",
+  "instead_of": "Image on top, text below, rounded border",
+  "usage": "<CutoutCard><CutoutCardMedia>…<CutoutCardInsetLabel/></CutoutCardMedia>…</CutoutCard>",
+  "adapt": "Notch color must equal the surface behind it. Uses next/image, swap it for img elsewhere."
+ },
+ {
+  "id": "ripple-shader-button",
+  "title": "Кнопка с поверхностью из шейдера",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/ripple-button-shader.tsx",
+  "stack": "react",
+  "place": [
+   "button"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "medium",
+  "look": "The button surface is a live material and the press sends a wave through it.",
+  "when": "The single most important action on a brand page.",
+  "instead_of": "Flat rounded button with a hover color",
+  "usage": "<RippleButtonShader shader={glsl}>Reserve a table</RippleButtonShader>",
+  "adapt": "Write vec3 surface(vec2 p) for the brand material: metal, water, silk. Helpers: noise, edge, ring, wake, wave, label, size. One per page.",
+  "css": "@theme inline {\n  --animate-rippling: rippling var(--duration) ease-out;\n}\n@keyframes rippling {\n  0% {\n    opacity: 1;\n  }\n  100% {\n    transform: scale(2);\n    opacity: 0;\n  }\n}"
+ },
+ {
+  "id": "magnetic",
+  "title": "Магнитное притяжение к курсору",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/magnetic.tsx",
+  "stack": "react",
+  "place": [
+   "button",
+   "navigation"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "The control leans toward the pointer and springs back.",
+  "when": "One round action, a logo or an icon link.",
+  "instead_of": "Scale on hover",
+  "usage": "<Magnetic intensity={0.4} range={110}><button>…</button></Magnetic>",
+  "adapt": "Fine pointers only. The hit area must not move away from the pointer.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "border-beam",
+  "title": "Луч бежит по рамке",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/border-beam.tsx",
+  "stack": "react",
+  "place": [
+   "button",
+   "card",
+   "input"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "A short beam of light travels around the edge.",
+  "when": "One active, running or recommended item.",
+  "instead_of": "Colored border or badge",
+  "usage": "<BorderBeam size={90} duration={7} colorFrom=\"#d9a441\" colorTo=\"#1d5a49\" />",
+  "adapt": "Start it on state change and stop it when the state ends. Never on every card.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "glare-hover",
+  "title": "Блик по поверхности",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/glare-hover.tsx",
+  "stack": "react",
+  "place": [
+   "card",
+   "button"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "A diagonal glint crosses the surface on hover like light on foil.",
+  "when": "Tickets, bank and gift cards, covers, collectibles.",
+  "instead_of": "Shadow grows on hover",
+  "usage": "<GlareHover duration={700} background=\"#1d5a49\" width=\"384px\" height=\"224px\">…</GlareHover>",
+  "adapt": "Set size and color by props, classes do not override them. Match the glint to the material.",
+  "guard": "Has no reduced-motion branch. Render the final state when prefers-reduced-motion is set."
+ },
+ {
+  "id": "tilt",
+  "title": "Наклон карточки в объёме",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/tilt.tsx",
+  "stack": "react",
+  "place": [
+   "card",
+   "media"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "The object turns toward the pointer with spring weight.",
+  "when": "One physical object: ticket, cover, device, badge.",
+  "instead_of": "translateY(-4px) on hover",
+  "usage": "<Tilt rotationFactor={9}>…</Tilt>",
+  "adapt": "Set inner layers at different translateZ. Pair with glare-hover.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "animated-beam",
+  "title": "Лучи соединяют узлы",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/animated-beam.tsx",
+  "stack": "react",
+  "place": [
+   "data",
+   "media"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "Pulses of light travel along curved cables between real elements.",
+  "when": "Integrations, delivery route, payment or data flow.",
+  "instead_of": "Icons in a row with arrows",
+  "usage": "<AnimatedBeam containerRef={box} fromRef={a} toRef={b} duration={3} pathWidth={4} />",
+  "adapt": "Label every node. Direction must match the real flow."
+ },
+ {
+  "id": "animated-list",
+  "title": "Живая лента событий",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/animated-list.tsx",
+  "stack": "react",
+  "place": [
+   "list"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "New events spring in at the top and push the rest down.",
+  "when": "Orders, payments, alerts in real time.",
+  "instead_of": "Static list with badges",
+  "usage": "<AnimatedList delay={1200}>{events}</AnimatedList>",
+  "adapt": "Feed from real or labelled sample events. Pause on hover and focus.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "number-ticker",
+  "title": "Цифры прокручиваются по разрядам",
+  "repo": "flohoeller/affectui",
+  "path": "motion/number-ticker.tsx",
+  "stack": "react",
+  "place": [
+   "data"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "Only the digits that change roll, with locale formatting and tabular width.",
+  "when": "Totals, prices, live counters after a user action.",
+  "instead_of": "Count-up from zero on page load",
+  "usage": "<NumberTicker value={total} locale=\"ru-RU\" format={{ style: \"currency\", currency: \"RUB\" }} />",
+  "adapt": "Animate on change, not for show. Values must be real."
+ },
+ {
+  "id": "sliding-tabs",
+  "title": "Вкладки: контент едет в сторону выбора",
+  "repo": "nolly-studio/cult-ui",
+  "path": "apps/www/registry/default/ui/direction-aware-tabs.tsx",
+  "stack": "react",
+  "place": [
+   "navigation"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "The panel slides in the direction of the chosen tab and its height adapts.",
+  "when": "Two to five peer views.",
+  "instead_of": "Underlined tabs with an instant swap",
+  "usage": "<DirectionAwareTabs tabs={[{ id: 0, label: \"Day\", content }]} />",
+  "adapt": "Restyle the tray. Add roles tab and tabpanel with arrow keys.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "active-pill",
+  "title": "Плашка перетекает между пунктами",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/animated-background.tsx",
+  "stack": "react",
+  "place": [
+   "navigation",
+   "list"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "One highlight glides between items under hover or selection.",
+  "when": "Menus, filters, segmented choices, rows.",
+  "instead_of": "Each item lights up separately",
+  "usage": "<AnimatedBackground defaultValue=\"a\" enableHover>{items with data-id}</AnimatedBackground>",
+  "adapt": "Shape the highlight like the brand: marker stroke, notch, ticket.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "theme-reveal",
+  "title": "Смена темы разворачивается от кнопки",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/animated-theme-toggler.tsx",
+  "stack": "react",
+  "place": [
+   "transition",
+   "button"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "The new theme expands across the whole page from the switch.",
+  "when": "Any product with light and dark modes.",
+  "instead_of": "Instant flip or a sun and moon switch",
+  "usage": "<AnimatedThemeToggler />",
+  "adapt": "Connect to the existing theme provider and storage key.",
+  "css": "::view-transition-old(root), ::view-transition-new(root) {\n  animation: none;\n  mix-blend-mode: normal;\n}\nhtml[data-magicui-theme-vt=\"active\"]::view-transition-group(root) {\n  animation-duration: var(--magicui-theme-toggle-vt-duration);\n}\nhtml[data-magicui-theme-vt=\"active\"]::view-transition-new(root) {\n  clip-path: var(--magicui-theme-vt-clip-from);\n}"
+ },
+ {
+  "id": "morphing-dialog",
+  "title": "Карточка раскрывается в диалог",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/morphing-dialog.tsx",
+  "stack": "react",
+  "place": [
+   "overlay",
+   "card",
+   "transition"
+  ],
+  "surface": [
+   "show",
+   "work"
+  ],
+  "weight": "light",
+  "look": "The card itself becomes the dialog: image, title and frame travel to new positions.",
+  "when": "Product, person or project detail.",
+  "instead_of": "Centered modal that fades in",
+  "usage": "<MorphingDialog><MorphingDialogTrigger>…</MorphingDialogTrigger><MorphingDialogContainer>…</MorphingDialogContainer></MorphingDialog>",
+  "adapt": "Share image and title between both states. Check Escape and focus return.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "morphing-popover",
+  "title": "Кнопка превращается в форму",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/morphing-popover.tsx",
+  "stack": "react",
+  "place": [
+   "overlay",
+   "button",
+   "input"
+  ],
+  "surface": [
+   "work",
+   "show"
+  ],
+  "weight": "light",
+  "look": "The trigger expands into the panel it opens.",
+  "when": "Quick note, filter, share, add item.",
+  "instead_of": "Dropdown detached from its button",
+  "usage": "<MorphingPopover><MorphingPopoverTrigger>…</MorphingPopoverTrigger><MorphingPopoverContent>…</MorphingPopoverContent></MorphingPopover>",
+  "adapt": "Keep the panel under 360px. Move focus into the first field.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "expandable-screen",
+  "title": "Кнопка разворачивается на весь экран",
+  "repo": "nolly-studio/cult-ui",
+  "path": "apps/www/registry/default/ui/expandable-screen.tsx",
+  "stack": "react",
+  "place": [
+   "overlay",
+   "button",
+   "transition",
+   "hero"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "The main button grows until it is the whole screen with the form inside.",
+  "when": "Booking, contact, application, checkout start.",
+  "instead_of": "Link to a separate form page",
+  "usage": "<ExpandableScreen><ExpandableScreenTrigger>Book</ExpandableScreenTrigger><ExpandableScreenContent>…</ExpandableScreenContent></ExpandableScreen>",
+  "adapt": "The button and the screen share one color. Return focus on close.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "dynamic-island",
+  "title": "Остров, меняющий форму",
+  "repo": "nolly-studio/cult-ui",
+  "path": "apps/www/registry/default/ui/dynamic-island.tsx",
+  "stack": "react",
+  "place": [
+   "overlay",
+   "loading",
+   "data"
+  ],
+  "surface": [
+   "work",
+   "show"
+  ],
+  "weight": "medium",
+  "look": "One pill changes size and content between states with fluid springs.",
+  "when": "Call, timer, upload, player, order in progress.",
+  "instead_of": "Toast messages",
+  "usage": "<DynamicIslandProvider initialSize=\"compact\"><DynamicIsland id=\"order\">…</DynamicIsland></DynamicIslandProvider>",
+  "adapt": "Use two or three states that mean something.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "transition-panel",
+  "title": "Шаги формы сменяются с направлением",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/transition-panel.tsx",
+  "stack": "react",
+  "place": [
+   "transition",
+   "input"
+  ],
+  "surface": [
+   "work",
+   "show"
+  ],
+  "weight": "light",
+  "look": "Steps leave and enter along the direction of travel.",
+  "when": "Onboarding, booking, checkout.",
+  "instead_of": "Long form on one page",
+  "usage": "<TransitionPanel activeIndex={step} variants={v}>{panels}</TransitionPanel>",
+  "adapt": "Reverse the direction on Back. Keep entered values.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ },
+ {
+  "id": "otp-input",
+  "title": "Ввод кода с живыми состояниями",
+  "repo": "flohoeller/affectui",
+  "path": "components/otp-input.tsx",
+  "stack": "react",
+  "place": [
+   "input"
+  ],
+  "surface": [
+   "work"
+  ],
+  "weight": "light",
+  "look": "Digits drop in, a wrong code shakes, a right one closes into a confirmation.",
+  "when": "Sign in and payment confirmation.",
+  "instead_of": "Six plain boxes",
+  "usage": "<OtpInput length={6} onComplete={verify} status={status} align=\"center\" successLabel=\"…\" />",
+  "adapt": "Translate successLabel and errorMessage. Drive status from the server answer."
+ },
+ {
+  "id": "scroll-velocity",
+  "title": "Строка ускоряется от прокрутки",
+  "repo": "magicuidesign/magicui",
+  "path": "apps/www/registry/magicui/scroll-based-velocity.tsx",
+  "stack": "react",
+  "place": [
+   "scroll",
+   "text"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "Huge text drifts sideways and speeds up or reverses with the scroll.",
+  "when": "One loud break between sections: name, dates, city.",
+  "instead_of": "Logo strip",
+  "usage": "<ScrollVelocityContainer><ScrollVelocityRow baseVelocity={4} direction={1}>Dushanbe · 14 May</ScrollVelocityRow></ScrollVelocityContainer>",
+  "adapt": "Once per page, with words that matter."
+ },
+ {
+  "id": "infinite-slider",
+  "title": "Бесконечная лента, замедление при наведении",
+  "repo": "ibelick/motion-primitives",
+  "path": "components/core/infinite-slider.tsx",
+  "stack": "react",
+  "place": [
+   "media",
+   "list"
+  ],
+  "surface": [
+   "show"
+  ],
+  "weight": "light",
+  "look": "A continuous strip that eases to a slow walk under the pointer.",
+  "when": "Real photographs, covers, partner marks supplied by the owner.",
+  "instead_of": "Carousel with dots",
+  "usage": "<InfiniteSlider gap={24} speed={60} speedOnHover={18}>{items}</InfiniteSlider>",
+  "adapt": "Real items only. Provide a pause control when it runs longer than five seconds.",
+  "guard": "Wrap the app in <MotionConfig reducedMotion=\"user\">. Then check that looping movement stops too."
+ }
+]

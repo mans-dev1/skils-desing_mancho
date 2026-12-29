@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 09 Своё задание
+  short_description: Опишите задачу, выберите тему или элемент интерфейса
+  default_prompt: $studio-09
+policy:
+  allow_implicit_invocation: false

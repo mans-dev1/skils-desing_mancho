@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 08 Создать проект
+  short_description: Создать сайт, агента, график, приложение или игру
+  default_prompt: $studio-08
+policy:
+  allow_implicit_invocation: false

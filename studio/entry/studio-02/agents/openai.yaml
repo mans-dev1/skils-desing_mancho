@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 02 Улучшить дизайн
+  short_description: Сохранить стиль, улучшить сценарии и компоненты
+  default_prompt: $studio-02
+policy:
+  allow_implicit_invocation: false

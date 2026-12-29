@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 04 Анимации и эффекты
+  short_description: Настроить переходы, прокрутку и анимацию персонажей
+  default_prompt: $studio-04
+policy:
+  allow_implicit_invocation: false

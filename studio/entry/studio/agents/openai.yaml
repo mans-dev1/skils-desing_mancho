@@ -1,0 +1,4 @@
+interface:
+  display_name: Studio · 01 Полный редизайн
+  short_description: Новая концепция, все экраны, состояния и переходы
+  default_prompt: $studio

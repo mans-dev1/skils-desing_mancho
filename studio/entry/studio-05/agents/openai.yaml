@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 05 Ускорить работу
+  short_description: Измерить и ускорить React, графику или игровой цикл
+  default_prompt: $studio-05
+policy:
+  allow_implicit_invocation: false

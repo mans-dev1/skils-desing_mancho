@@ -1,0 +1,6 @@
+interface:
+  display_name: Studio · 07 Обновить библиотеку
+  short_description: Проверить источники, версии и изменения библиотеки
+  default_prompt: $studio-07
+policy:
+  allow_implicit_invocation: false

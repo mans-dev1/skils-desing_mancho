@@ -1,0 +1,6 @@
+interface:
+  display_name: "ST Mancho"
+  short_description: "Дизайн, редизайн и проверка интерфейсов"
+  default_prompt: "Use $st-mancho to review this interface and recommend concrete changes."
+policy:
+  allow_implicit_invocation: true

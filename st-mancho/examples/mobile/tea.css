@@ -1,0 +1,35 @@
+* {box-sizing:border-box}
+body {margin:0;color:#213d32;background:#faf6eb;font:16px "Segoe UI",sans-serif}
+main {max-width:1220px;padding:0 clamp(16px,5vw,64px) calc(24px + env(safe-area-inset-bottom));margin:auto}
+header,strong,.buy {display:flex;justify-content:space-between;align-items:center}
+header {height:72px;font-weight:600;font-size:14px}
+strong {gap:6px;font:italic bold 34px Georgia,serif;letter-spacing:-2px}
+figure {height:clamp(228px,38svh,430px);display:grid;place-items:center;margin:0;background:linear-gradient(132deg,#f2c48e,#eaa276 60%,#de8961);overflow:hidden}
+img {height:100%;width:100%;display:block;transition:transform .38s cubic-bezier(.18,.7,.2,1);object-fit:contain;min-height:0}
+figure[data-size="100"] img {transform:scale(1.09)}
+section {padding-top:24px}
+small {font-weight:600;letter-spacing:1.8px;text-transform:uppercase;color:#835037;font-size:12px}
+h1 {font:normal clamp(37px,9vw,68px)/1.08 Georgia,serif;letter-spacing:-.05em;margin:8px 0 12px}
+p {line-height:1.55;margin:0 0 20px;color:#485c50;max-width:38ch}
+fieldset {border:none;padding:0;margin:0 0 24px;display:flex;gap:8px}
+legend {margin-bottom:8px;padding:0;font-weight:600;font-size:14px}
+button {color:inherit;background:transparent;min-height:46px;border:1px solid #7b8276;border-radius:32px;font:600 16px "Segoe UI",sans-serif;cursor:pointer;flex:1}
+button[aria-pressed=true] {border:2px solid;background:#e4e9d9}
+button:disabled {opacity:.5;cursor:default}
+button[data-available=false] {text-decoration:line-through}
+button:not(:disabled):hover {border-color:currentColor;background:#ece5d3}
+button:focus-visible {outline:3px solid #ac4726;outline-offset:3px}
+.buy {background:#203f34;color:white;padding:16px 24px;width:100%;border:0}
+.buy:disabled {opacity:1;background:#405a4d}
+.buy:not(:disabled):hover {background:#34654e}
+button:not(:disabled):active {transform:scale(.98)}
+p[role] {margin-top:8px}
+p[role=alert] {color:#993820}
+p button {border:0;text-decoration:underline}
+@media(min-width:800px) {
+  article {display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;align-items:center}
+  header {height:96px}
+  figure {height:clamp(480px,72svh,680px)}
+  section {padding:0}
+}
+@media(prefers-reduced-motion:reduce) {img {transition:none}button:not(:disabled):active {transform:none}}

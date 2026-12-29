@@ -1,0 +1,61 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+      - name: Install into disposable profiles
+        shell: bash
+        run: |
+          if [[ "$RUNNER_OS" == "Windows" ]]; then py=python; else py=python3; fi
+          "$py" -B scripts/test.py
+          "$py" -B st-mancho/versions/tests.py
+      - name: Reproduce the Windows quick start on the runner
+        if: runner.os == 'Windows' && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'mans-dev1/skils-desing_mancho'
+        shell: pwsh
+        run: |
+          $p = if (Test-Path 'D:\') { 'D:\desing-mancho' } else { "$HOME\desing-mancho" }; git clone https://github.com/mans-dev1/skils-desing_mancho.git "$p"; if ($LASTEXITCODE -eq 0) { python -B "$p\install.py" }
+          if ($LASTEXITCODE -ne 0) { throw 'Quick start failed' }
+          python -B "$p\install.py" check
+          if ($LASTEXITCODE -ne 0) { throw 'Link check failed' }
+          python -B "$p\install.py" remove
+      - name: Reproduce the macOS quick start on the runner
+        if: runner.os == 'macOS' && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'mans-dev1/skils-desing_mancho'
+        shell: bash
+        run: |
+          git clone https://github.com/mans-dev1/skils-desing_mancho.git "$HOME/desing-mancho" && python3 -B "$HOME/desing-mancho/install.py"
+          python3 -B "$HOME/desing-mancho/install.py" check
+          python3 -B "$HOME/desing-mancho/install.py" remove
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - run: npm ci --ignore-scripts
+      - run: npm run check
+      - run: npx --no-install playwright install chromium
+      - name: Exercise shipped offline pages
+        run: npm test
+      - name: Check clean rebuild
+        run: npm run build && npm test
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: examples
+          path: test-results/*.png
+          retention-days: 3

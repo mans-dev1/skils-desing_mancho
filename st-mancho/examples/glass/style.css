@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "../../components/liquid-glass";
+@source "./Poster.tsx";
+@custom-variant dark (&:where(.dark, .dark *));
+body { margin:0; background:#f8f5ec; color:#192d33; font:16px/1.4 "Segoe UI", Arial, sans-serif }
+#root { width:min(92%, 1280px); margin:auto }
+header,footer,strong,.tools { display:flex; align-items:center; justify-content:space-between; gap:12px }
+header { min-height:80px; flex-wrap:wrap; padding:14px 0 }
+strong { font-size:24px; font-weight:700; letter-spacing:-1px; gap:8px }
+header span,output { font-size:15px; font-weight:500 }
+figure { position:relative; margin:0 }
+img { width:100%; display:block; height:auto }
+.tools { position:absolute; inset:auto 4.8% 6%; flex-wrap:wrap }
+.tools [role=radio] { color:#1c2a33 }
+.tools [aria-checked=true] { color:black }
+footer { padding:20px 0 32px; flex-wrap:wrap }
+h1 { font-size:22px; font-weight:600; letter-spacing:-.5px }
+h1 span { font-weight:400; color:#576266 }
+@media (max-width:610px) {
+  .tools { position:static; padding:18px 12px; justify-content:center; background:#233e49 }
+  header span { display:none }
+  footer { padding-top:14px; gap:6px }
+  header { min-height:64px }
+}
+@media (max-width:360px) {
+  .tools { padding-inline:4px }
+}

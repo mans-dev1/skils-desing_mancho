@@ -1,0 +1,415 @@
+[
+  {
+    "id": 11,
+    "title": "Идеи дизайна",
+    "slug": "ideate",
+    "modes": [
+      1,
+      2,
+      8,
+      9
+    ],
+    "work": "Identify the audience, primary action, constraints and deliverable. Compare two distinct layouts using the same representative content. Explain the trade-offs. Stop at concepts for an ideas-only brief.",
+    "check": "At the target size, compare type hierarchy, proportions and first action. Verify reference relevance and describe how the layouts differ beyond color.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/product-design/skills/ideate"
+  },
+  {
+    "id": 12,
+    "title": "Скриншот в сайт",
+    "slug": "image-to-code",
+    "modes": [
+      1,
+      2,
+      3,
+      8,
+      9
+    ],
+    "work": "Identify the supplied frame and viewport. Measure columns, type, spacing and image crops. Map visible states to working components and define how they reflow at narrow widths.",
+    "check": "Compare renders at the reference width and on mobile. Exercise each visible control. List missing assets, layout differences and states inferred from the still image.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/product-design/skills/image-to-code"
+  },
+  {
+    "id": 13,
+    "title": "Макет или URL в код",
+    "slug": "url-to-code",
+    "modes": [
+      1,
+      2,
+      3,
+      8,
+      9
+    ],
+    "work": "Verify access and reuse rights for the source. Respect site terms. For Figma, inspect the frame, variants, variables and export settings. Capture desktop, mobile and key interactive states before building.",
+    "check": "Compare structure, typography, line breaks, focus behavior and transitions at matching viewports. Flag unavailable states and distinguish observations from assumptions.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/product-design/skills/url-to-code"
+  },
+  {
+    "id": 14,
+    "title": "Аудит пользовательского пути",
+    "slug": "audit",
+    "modes": [
+      1,
+      2,
+      3,
+      6,
+      8,
+      9
+    ],
+    "work": "Trace one task from entry to completion in read-only mode. Record the user's goal, expected feedback, observed obstacle, cost of failure and available recovery at each step.",
+    "check": "Give each finding a reproducible step, evidence, severity, proposed fix and retest. Label predicted conversion effects as hypotheses unless supported by measurements.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/product-design/skills/audit"
+  },
+  {
+    "id": 15,
+    "title": "Анализ отзывов",
+    "slug": "research",
+    "modes": [
+      1,
+      2,
+      6,
+      8,
+      9
+    ],
+    "work": "Define the product, audience, date range and channels. Deduplicate authorized feedback, group it by user task and retain positive examples and counterexamples. Remove identifying details.",
+    "check": "Report sources, dates, sample size, counts per theme and sampling limits. Trace each conclusion to evidence and propose a measurable follow-up experiment.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/product-design/skills/research"
+  },
+  {
+    "id": 16,
+    "title": "Агент на Agents SDK",
+    "slug": "agents-sdk",
+    "modes": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Match the installed Agents SDK to official guidance. Define inputs, outputs, state and tool permissions. Start with one agent. Isolate side effects, cap steps and set timeouts and cancellation behavior.",
+    "check": "Test success, invalid input, tool failure, timeout and step exhaustion. Confirm cancellation prevents further actions. Distinguish mock tests from live calls. Deploy only on explicit request.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/openai-developers/skills/agents-sdk"
+  },
+  {
+    "id": 17,
+    "title": "Приложение ChatGPT",
+    "slug": "build-chatgpt-app",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Check the applicable Apps SDK version and official examples. Define MCP tool schemas and annotations first. If a widget is needed, map its resources, bridge, state ownership and content security policy.",
+    "check": "Verify initialization, tool discovery, calls, duplicate requests and error recovery. For widgets, reopen and confirm state synchronization. Report in-ChatGPT checks separately from local tests.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/openai-developers/skills/build-chatgpt-app"
+  },
+  {
+    "id": 18,
+    "title": "Диагностика OpenAI API",
+    "slug": "openai-api-troubleshooting",
+    "modes": [
+      3,
+      5,
+      6,
+      9
+    ],
+    "work": "Record the sanitized status, error type, SDK version and smallest failing request. Distinguish network, authentication, permissions, schema, quota and temporary rate limits. Bound retries to safe, transient failures.",
+    "check": "Reproduce the failure. If a fix is authorized, repeat the same request within the approved budget and compare outcomes. Exclude secrets, headers and private payloads from evidence.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/openai-developers/skills/openai-api-troubleshooting"
+  },
+  {
+    "id": 19,
+    "title": "Подготовка к модерации ChatGPT",
+    "slug": "chatgpt-app-submission",
+    "modes": [
+      6,
+      8,
+      9
+    ],
+    "work": "Compare current submission requirements with the actual MCP tools. Verify readOnlyHint, destructiveHint, openWorldHint, outputSchema, domains and CSP against behavior. Write chatgpt-app-submission.json only when requested outside audit mode.",
+    "check": "Validate the submission schema and justifications. For the pinned guide, check five positive cases with exact tool names and three negative cases. Report missing output schemas. Audit produces findings only. Submit only on explicit request.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/openai-developers/skills/chatgpt-app-submission"
+  },
+  {
+    "id": 20,
+    "title": "Безопасная настройка API-ключа",
+    "slug": "openai-platform-api-key",
+    "modes": [
+      3,
+      6,
+      8,
+      9
+    ],
+    "work": "Identify the configuration source and whether a key exists without exposing its value. Use a protected setup flow only on explicit request. The owner signs in. Keep secrets out of chat, source, browser code and logs.",
+    "check": "Check client bundles, tracked files and logs for accidental exposure without printing values. Report whether connectivity was tested. Never create, change or revoke credentials during an audit.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/openai-developers/skills/openai-platform-api-key"
+  },
+  {
+    "id": 21,
+    "title": "Интерактивный график D3",
+    "slug": "d3-data-visualization",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Define the question, field types, units, missing-value policy, scales and stable data keys. Assign one owner to each DOM subtree. Use D3 for geometry and synchronize selection, labels and an accessible table.",
+    "check": "Refresh and reorder data to detect duplicate marks. Test zero, missing and boundary values, long labels, resizing and keyboard selection. Reconcile displayed values with the source.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-data-visualization/skills/d3-data-visualization"
+  },
+  {
+    "id": 22,
+    "title": "3D-визуализация данных",
+    "slug": "threejs-data-visualization",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Explain what depth reveals. Separate data from scene state. Define the camera, picking, legend, reset and a 2D fallback. Batch repeated geometry for large datasets.",
+    "check": "Match picked values to source rows and inspect occlusion. Measure frame time and memory. Test WebGL loss, fallback and teardown. Confirm remounting leaves one active render loop.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-data-visualization/skills/threejs-data-visualization"
+  },
+  {
+    "id": 23,
+    "title": "Диаграмма Ганта",
+    "slug": "gantt-chart-visualization",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Model tasks, milestones, dependencies and calendars. State the time zone and end-date convention. Flag cycles and missing dependencies. Keep table rows, bars and selections synchronized.",
+    "check": "Test overlaps, zoom, long titles, boundary dates, keyboard controls and export. Verify duration calculations against a known schedule. Show a critical path only when the inputs support it.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-data-visualization/skills/gantt-chart-visualization"
+  },
+  {
+    "id": 24,
+    "title": "Графика при прокрутке",
+    "slug": "scrollytelling-and-parallax-data-visualization",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Map each narrative step to a claim, highlighted data, camera position and final state. Derive the scene from scroll progress. Provide a static sequence for reduced motion.",
+    "check": "Reverse direction, skip steps quickly and reload mid-page. Verify the same position gives the same state. Check mobile layouts and ensure text and conclusions remain available without animation.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization"
+  },
+  {
+    "id": 25,
+    "title": "UML и архитектура систем",
+    "slug": "uml-and-software-architecture-visualization",
+    "modes": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Choose a diagram type for the reader's question. Define nodes, system boundaries, relationship types, directions and multiplicities. Retain an editable model and legend. Split dense systems into linked views.",
+    "check": "Cross-check relationships against code or schemas. Inspect crossings, labels and legibility at multiple zoom levels. Verify a text equivalent and confirm the export preserves all nodes and links.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-data-visualization/skills/uml-and-software-architecture-visualization"
+  },
+  {
+    "id": 26,
+    "title": "Сайт или веб-приложение",
+    "slug": "frontend-app-builder",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      9
+    ],
+    "work": "Identify the primary task and visual direction. Establish content hierarchy, grid, imagery and component states. Build responsive views in the existing stack and connect the main action to its real outcome.",
+    "check": "Compare the chosen design on narrow and wide screens. Complete the main task by keyboard. Check loading, empty, error, retry and success states, including focus after navigation.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/frontend-app-builder"
+  },
+  {
+    "id": 27,
+    "title": "Тесты и отладка сайта",
+    "slug": "frontend-testing-debugging",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Record the route, viewport, fixture and exact steps. Reproduce in isolation. Correlate visible symptoms with the DOM, console and network. Apply the smallest root-cause fix only when edits are in scope.",
+    "check": "Repeat the original journey and one nearby failure case. Check for new console errors and unexpected requests. Separate build results from interaction results. Keep private data out of traces.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/frontend-testing-debugging"
+  },
+  {
+    "id": 28,
+    "title": "Производительность React",
+    "slug": "react-best-practices",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Profile the slow interaction first. Inspect request waterfalls, initial bundle size, server and client boundaries, subscriptions and unnecessary renders. Change only the measured bottleneck.",
+    "check": "Repeat measurements with the same data, device and build settings. Compare timings or byte counts and verify state, hydration and remount behavior. Report uncertainty when results overlap.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/react-best-practices"
+  },
+  {
+    "id": 29,
+    "title": "Компоненты и формы shadcn/ui",
+    "slug": "shadcn-best-practices",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "work": "Read components.json. Identify the underlying Base or Radix primitives, aliases, theme and icon set. Reuse existing components, semantic tokens, labels and validation. Review the diff before upgrading.",
+    "check": "Verify focus entry and return, keyboard operation, error announcements and duplicate submission prevention. Check each supported theme and confirm local customizations survive the change.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/shadcn-best-practices"
+  },
+  {
+    "id": 30,
+    "title": "Платежи Stripe",
+    "slug": "stripe-best-practices",
+    "modes": [
+      2,
+      3,
+      6,
+      8,
+      9
+    ],
+    "work": "Identify the flow for a single charge, subscription or platform. Check official docs for the API version. Compute totals server-side, verify webhook signatures and handle events idempotently. Default to test mode.",
+    "check": "Exercise success, decline, cancellation, duplicate and out-of-order events. Confirm server-side payment state before fulfillment, including a redirect without confirmation. Require explicit authorization for live operations.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/build-web-apps/skills/stripe-best-practices"
+  },
+  {
+    "id": 31,
+    "title": "2D-игра на Phaser",
+    "slug": "phaser-2d-game",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Keep game rules and state independent of Phaser scenes. Map input to actions. Configure loading, collisions, camera and pause behavior. Release handlers and timers on scene shutdown.",
+    "check": "Test startup, controls, collisions, pause, outcome and restart. Exercise touch and resize. Repeat a scene transition and verify each input triggers exactly one action.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/game-studio/skills/phaser-2d-game"
+  },
+  {
+    "id": 32,
+    "title": "3D-игра на Three.js",
+    "slug": "three-webgl-game",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Preserve the project stack. Separate simulation, input and rendering. Define world units, fixed physics steps, model loading, camera, lighting and collisions. Release GPU resources on teardown.",
+    "check": "Check the first controllable frame, movement, camera occlusion, focus loss and restart. Compare frame time and memory across viewport sizes and repeated restarts.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/game-studio/skills/three-webgl-game"
+  },
+  {
+    "id": 33,
+    "title": "Спрайты и анимация персонажа",
+    "slug": "sprite-pipeline",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Use an approved reference pose. Define phases and a stable pivot. Assemble a consistent sprite strip with uniform cells, scale, alpha and foot placement. Preserve source frames, timings and metadata.",
+    "check": "Play the loop at game size and in slow motion. Check the loop seam, silhouette, pivot drift, cropping and neighboring frame bleed. Verify exported frame order and timing.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/game-studio/skills/sprite-pipeline"
+  },
+  {
+    "id": 34,
+    "title": "Игровые меню и HUD",
+    "slug": "game-ui-frontend",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Prioritize the main action and essential game metrics. Respect safe areas. Separate menus, HUD, pause and results. Bind each to game state and give the active layer control of focus and input.",
+    "check": "Check contrast against moving scenes, touch targets, keyboard navigation and return to play. Confirm menu input cannot trigger gameplay and HUD values follow actual state.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/game-studio/skills/game-ui-frontend"
+  },
+  {
+    "id": 35,
+    "title": "Проверка игры",
+    "slug": "game-playtest",
+    "modes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "work": "Start from a clean session. Trace first input, objective, win or loss, pause and restart. Match actions to visible frames, state changes and console errors. Use a repeatable seed when available.",
+    "check": "For each defect, give steps, expected and actual results, severity and evidence. Retest authorized fixes on the same path. List untested devices and input methods.",
+    "url": "https://github.com/openai/plugins/tree/e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3/plugins/game-studio/skills/game-playtest"
+  }
+]
